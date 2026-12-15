@@ -106,11 +106,8 @@
 
   function renderBracket() {
     if (!cached) return;
-    const {schedule, regularSeasonWeeks} = cached;
-    let playoffGames = schedule.filter(m => {
-      const tier = tierName(m.playoffTierType);
-      return tier === activeTier && Number(m.matchupPeriodId) > regularSeasonWeeks;
-    });
+    const {schedule} = cached;
+    let playoffGames = schedule.filter(m => tierName(m.playoffTierType) === activeTier);
     if (!playoffGames.length) {
       bracketRoot.innerHTML = '<div class="pb-empty">No matchups are available in this bracket yet.</div>';
       return;
@@ -139,16 +136,15 @@
       if (!response.ok) throw new Error("ESPN returned HTTP " + response.status);
       const data = await response.json();
       if (!Array.isArray(data.schedule) || !Array.isArray(data.teams)) throw new Error("ESPN did not return schedule/team data. Check that the league is public.");
-      const regularSeasonWeeks = Number(data.settings?.scheduleSettings?.matchupPeriodCount || 0);
       const schedule = data.schedule;
-      const tiers = new Set(schedule.filter(m => Number(m.matchupPeriodId) > regularSeasonWeeks).map(m => tierName(m.playoffTierType)).filter(Boolean));
+      const tiers = new Set(schedule.map(m => tierName(m.playoffTierType)).filter(Boolean));
       if (!tiers.size) {
         status.textContent = "ESPN data loaded, but no playoff matchups were found for " + year + ".";
         bracketRoot.innerHTML = '<div class="pb-empty">The ESPN schedule does not contain playoff matchups for this season yet. The bracket will populate when ESPN publishes them.</div>';
         tierTabs.hidden = true;
         return;
       }
-      cached = {teams:data.teams, schedule, regularSeasonWeeks};
+      cached = {teams:data.teams, schedule};
       renderTierTabs(tiers);
       renderBracket();
       status.textContent = year + " season · " + data.teams.length + " teams · Updated from ESPN";
