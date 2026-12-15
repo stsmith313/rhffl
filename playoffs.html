@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RHFL Playoffs</title>
+  <link rel="stylesheet" href="CSS/static.css">
+  <link rel="stylesheet" href="CSS/playoffs.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="Logos/trophy.png">
+</head>
+<body>
+  <div class="content">
+    <div class="nav"><div class="top">
+      <a href="index"><img src="Logos/trophy.svg" class="nav-logo" alt="RHFL Main Logo"></a>
+      <div id="menu-toggle"><div id="hamburger"><span></span><span></span><span></span></div><div id="cross"><span></span><span></span></div></div>
+      <ul>
+        <li><a href="index">Home</a></li><li><a href="playoffs">Playoffs</a></li>
+        <li><a href="hall-of-champions">Hall of Champions</a></li><li><a href="teams">Teams</a></li>
+        <li><a href="power-rankings">Power Rankings</a></li><li><a href="records">Records</a></li>
+      </ul>
+    </div></div>
+    <div class="mobile-nav"><a href="index"><img src="Logos/trophy.svg" class="nav-logo" alt="RHFL Main Logo"></a>
+      <ul><li><a href="index">Home</a></li><li><a href="playoffs">Playoffs</a></li>
+      <li><a href="hall-of-champions">Hall of Champions</a></li><li><a href="teams">Teams</a></li>
+      <li><a href="power-rankings">Power Rankings</a></li><li><a href="records">Records</a></li></ul>
+    </div>
+    <main class="playoffs-page">
+      <div class="playoffs-heading">
+        <div><h1>RHFL Playoffs</h1><p>The road to the Rock Hill Fantasy League championship.</p></div>
+        <div class="pb-controls"><select id="playoff-season" aria-label="Season"></select><button id="playoff-refresh" type="button">Refresh</button></div>
+      </div>
+      <div id="playoff-status" role="status">Connecting to ESPN…</div>
+      <div id="playoff-tiers" class="pb-tabs" hidden></div>
+      <div id="playoff-bracket" class="pb-bracket" aria-live="polite"></div>
+    </main>
+    <footer class="mt-3"></footer>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.5.1.js" crossorigin="anonymous"></script>
+  <script src="JS/static.js"></script>
+  <script src="JS/playoffs.js"></script>
+</body>
+</html>
