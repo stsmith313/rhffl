@@ -18,9 +18,10 @@
     if (value === 0 || value === "0") return "WINNERS_BRACKET";
     if (value === 1 || value === "1") return "LOSERS_BRACKET";
     const v = String(value || "").toUpperCase();
+    if (v === "NONE" || !v) return null;
+    if (v.includes("CONSOLATION") || v.includes("LOSER")) return "LOSERS_BRACKET";
     if (v.includes("WINNER")) return "WINNERS_BRACKET";
-    if (v.includes("LOSER") || v.includes("CONSOLATION")) return "LOSERS_BRACKET";
-    return v;
+    return null;
   }
 
   function safeText(value) {
@@ -140,7 +141,7 @@
       if (!Array.isArray(data.schedule) || !Array.isArray(data.teams)) throw new Error("ESPN did not return schedule/team data. Check that the league is public.");
       const regularSeasonWeeks = Number(data.settings?.scheduleSettings?.matchupPeriodCount || 0);
       const schedule = data.schedule;
-      const tiers = new Set(schedule.filter(m => Number(m.matchupPeriodId) > regularSeasonWeeks).map(m => tierName(m.playoffTierType)));
+      const tiers = new Set(schedule.filter(m => Number(m.matchupPeriodId) > regularSeasonWeeks).map(m => tierName(m.playoffTierType)).filter(Boolean));
       if (!tiers.size) {
         status.textContent = "ESPN data loaded, but no playoff matchups were found for " + year + ".";
         bracketRoot.innerHTML = '<div class="pb-empty">The ESPN schedule does not contain playoff matchups for this season yet. The bracket will populate when ESPN publishes them.</div>';
