@@ -1,0 +1,29 @@
+/* RHFL playoff bracket */
+.playoffs-page{max-width:1400px;margin:0 auto;padding:38px 24px 70px;color:#171717}
+.playoffs-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.playoffs-heading h1{font-size:clamp(2rem,4vw,3rem);margin:0;font-weight:900;letter-spacing:-.04em}
+.playoffs-heading p{margin:8px 0 0;color:#777}
+.pb-controls{display:flex;align-items:center;gap:10px}
+.pb-controls select,.pb-controls button{font:inherit;border:1px solid #d7d7d7;border-radius:8px;background:#fff;padding:10px 13px;color:#222}
+.pb-controls button{background:#111;color:#fff;cursor:pointer;font-weight:700}
+#playoff-status{font-size:.9rem;color:#777;margin:12px 0 22px}
+.pb-tabs{display:flex;gap:8px;margin:0 0 20px}
+.pb-tab{border:1px solid #ddd;background:#fff;border-radius:8px;padding:10px 16px;font-weight:800;cursor:pointer}
+.pb-tab.active{background:#111;color:#fff;border-color:#111}
+.pb-bracket{display:flex;align-items:stretch;gap:28px;overflow-x:auto;padding:12px 4px 24px;min-height:260px}
+.pb-round{flex:1 0 260px;min-width:260px;display:flex;flex-direction:column;gap:18px}
+.pb-round h3{font-size:1rem;text-transform:uppercase;letter-spacing:.1em;border-bottom:3px solid #f2c900;padding:0 0 12px;margin:0;font-weight:900}
+.pb-round-games{display:flex;flex-direction:column;justify-content:space-around;gap:24px;flex:1}
+.pb-game{background:#fff;border:1px solid #dedede;border-radius:10px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.06);position:relative}
+.pb-game-meta{display:flex;justify-content:space-between;background:#f5f5f5;padding:8px 12px;font-size:.68rem;font-weight:900;letter-spacing:.09em;color:#777}
+.pb-team{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:9px;padding:12px;border-bottom:1px solid #eee;min-height:58px}
+.pb-team:last-child{border-bottom:0}
+.pb-team img{width:32px;height:32px;object-fit:contain}
+.pb-team-name{font-size:.88rem;font-weight:800;overflow-wrap:anywhere}
+.pb-team strong{font-variant-numeric:tabular-nums;font-size:.9rem}
+.pb-team.is-winner{background:#f1f8f0}
+.pb-team.is-winner .pb-team-name,.pb-team.is-winner strong{color:#176b2c}
+.pb-team.is-loser{opacity:.48}
+.pb-bye-note{padding:9px 12px;background:#fff8d9;color:#745c00;font-size:.75rem;font-weight:800}
+.pb-empty{border:1px dashed #bbb;border-radius:12px;padding:30px;color:#666;background:#fafafa;max-width:760px;line-height:1.6}
+@media(max-width:650px){.playoffs-page{padding:26px 14px 50px}.playoffs-heading{align-items:flex-start}.pb-controls{width:100%}.pb-controls select{flex:1}.pb-bracket{gap:16px}.pb-round{flex-basis:245px;min-width:245px}}
