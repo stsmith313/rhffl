@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   update-navigation:
-    if: ${{ !startsWith(github.event.head_commit.message, 'Add Playoffs navigation to all HTML pages') }}
+    if: \${{ !startsWith(github.event.head_commit.message, 'Add Playoffs navigation to all HTML pages') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,46 +20,31 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import re
-          
+
           changed = []
-          skipped = []
           for path in Path('.').rglob('*.html'):
               if '.git' in path.parts or path.stat().st_size == 0:
                   continue
               source = path.read_text(encoding='utf-8')
-              depth = len(path.parent.parts)
-              href = '../' * depth + 'playoffs'
-              edits = 0
-              
+              href = '../' * len(path.parent.parts) + 'playoffs'
+
               def update_list(match):
-                  nonlocal_edits = [0]
                   block = match.group(0)
-                  home = re.search(r'<li\\b[^>]*>\\s*<a\\b[^>]*>\\s*Home\\s*</a>\\s*</li>', block, re.I)
+                  home = re.search(r'<li\b[^>]*>\s*<a\b[^>]*>\s*Home\s*</a>\s*</li>', block, re.I)
                   if not home:
                       return block
-                  if re.search(r'<a\\b[^>]*href=["\'][^"\']*playoffs(?:\\.html)?(?:[?#][^"\']*)?["\'][^>]*>\\s*Playoffs\\s*</a>', block, re.I):
+                  if re.search(r'<a\b[^>]*href=["\'][^"\']*playoffs(?:[.]html)?(?:[?#][^"\']*)?["\'][^>]*>\s*Playoffs\s*</a>', block, re.I):
                       return block
-                  insertion = f'\\n                <li><a href="{href}">Playoffs</a></li>'
-                  nonlocal_edits[0] = 1
+                  changed.append(str(path))
+                  insertion = f'\n                <li><a href="{href}">Playoffs</a></li>'
                   return block[:home.end()] + insertion + block[home.end():]
-              
-              def apply_list(match):
-                  nonlocal edits
-                  updated = update_list(match)
-                  if updated != match.group(0):
-                      edits += 1
-                  return updated
-              
-              result = re.sub(r'<ul\\b[^>]*>[\\s\\S]*?</ul>', apply_list, source, flags=re.I)
+
+              result = re.sub(r'<ul\b[^>]*>[\s\S]*?</ul>', update_list, source, flags=re.I)
               if result != source:
                   path.write_text(result, encoding='utf-8')
-                  changed.append(str(path))
-              else:
-                  skipped.append(str(path))
-          
-          print(f'Updated {len(changed)} HTML files:')
-          print('\\n'.join(changed))
-          print(f'No navigation change needed / no Home nav: {len(skipped)}')
+
+          print(f'Updated navigation in {len(set(changed))} HTML files:')
+          print('\n'.join(sorted(set(changed))))
           PY
       - name: Commit navigation updates
         run: |
