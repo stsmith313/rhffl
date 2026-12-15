@@ -70,3 +70,36 @@ $(window).on('load',function() {
     $(this).toggleClass('open');
     $('.mobile-nav').toggleClass('open');
   })
+
+// Add the Playoffs link consistently to every page that uses the shared navigation.
+(function addPlayoffsNavigationLink() {
+  function updateNavigation() {
+    const segments = window.location.pathname.split("/").filter(Boolean);
+    const depth = Math.max(0, segments.length - 1);
+    const prefix = "../".repeat(depth);
+    const href = prefix + "playoffs";
+
+    document.querySelectorAll(".nav ul, .mobile-nav ul").forEach((list) => {
+      if (list.querySelector('a[href$="playoffs"], a[href$="playoffs.html"]')) return;
+
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = "Playoffs";
+      item.appendChild(link);
+
+      const hallLink = list.querySelector('a[href*="hall-of-champions"]');
+      if (hallLink && hallLink.parentElement) {
+        hallLink.parentElement.insertAdjacentElement("afterend", item);
+      } else {
+        list.appendChild(item);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", updateNavigation);
+  } else {
+    updateNavigation();
+  }
+})();
