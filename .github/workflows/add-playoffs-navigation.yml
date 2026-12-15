@@ -9,7 +9,6 @@ permissions:
 
 jobs:
   update-navigation:
-    if: \${{ !startsWith(github.event.head_commit.message, 'Add Playoffs navigation to all HTML pages') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
