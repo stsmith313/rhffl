@@ -2,21 +2,6 @@ const LEAGUE_ID = "467985";
 const SEASON_ID = 2026;
 const REFRESH_INTERVAL = 60 * 1000; // 1 minute
 
-const LOCAL_LOGOS = {
-  1: "Logos/ridge.png",
-  3: "Logos/kevin.png",
-  4: "Logos/josiah.png",
-  5: "Logos/scott.png",
-  10: "Logos/chandler.png",
-  12: "Logos/garrett.png",
-  13: "Logos/spencer.png",
-  16: "Logos/krista.png",
-  18: "Logos/gabi.png",
-  20: "Logos/joey.png",
-  19: "Logos/sam.png",
-  15: "Logos/chris.png",
-};
-
 let currentWeek = 15; // <-- Force starting week here
 
 // --- Fetch and render matchups ---
@@ -67,8 +52,8 @@ async function fetchMatchups(leagueId, seasonId, week) {
         away.rosterForCurrentScoringPeriod?.appliedStatTotal ?? 0
       ).toFixed(2);
 
-      const homeLogo = LOCAL_LOGOS[home.teamId] || homeTeam?.logo;
-      const awayLogo = LOCAL_LOGOS[away.teamId] || awayTeam?.logo;
+      const homeLogo = getRHFLTeamLogo(home.teamId);
+      const awayLogo = getRHFLTeamLogo(away.teamId);
 
       let homeClass = "tie";
       let awayClass = "tie";
