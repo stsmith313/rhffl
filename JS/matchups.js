@@ -44,8 +44,8 @@ async function fetchMatchups(leagueId, seasonId, week) {
       const homeScore = Number(home.rosterForCurrentScoringPeriod?.appliedStatTotal ?? home.totalPoints ?? 0).toFixed(2);
       const awayScore = Number(away.rosterForCurrentScoringPeriod?.appliedStatTotal ?? away.totalPoints ?? 0).toFixed(2);
 
-      const homeLogo = getRHFLTeamLogo(home.teamId);
-      const awayLogo = getRHFLTeamLogo(away.teamId);
+      const homeLogo = getRHFLTeamLogo(homeTeam);
+      const awayLogo = getRHFLTeamLogo(awayTeam);
 
       let homeClass = "tie";
       let awayClass = "tie";
