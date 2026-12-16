@@ -30,7 +30,7 @@ async function fetchStandings() {
                 pf,
                 margin,
                 // Use custom mapping for logos:
-                logoFile: getRHFLTeamLogo(team.id)
+                logoFile: getRHFLTeamLogo(team)
             };
 
             if (!divisions[divisionName]) {
