@@ -1,11 +1,6 @@
 (() => {
   const LEAGUE_ID = "467985";
   const DEFAULT_SEASON = 2026;
-  const LOGOS = {
-    1:"ridge.png",3:"kevin.png",4:"josiah.png",5:"scott.png",10:"chandler.png",
-    12:"garrett.png",13:"spencer.png",16:"krista.png",18:"gabi.png",20:"joey.png",
-    19:"sam.png",15:"chris.png"
-  };
   const $ = (id) => document.getElementById(id);
   const seasonSelect = $("playoff-season");
   const bracketRoot = $("playoff-bracket");
@@ -33,7 +28,7 @@
   }
 
   function teamLogo(team) {
-    return team ? "Logos/" + (LOGOS[team.id] || "default.png") : "Logos/default.png";
+    return getRHFLTeamLogo(team?.id);
   }
 
   function getWinner(match) {
@@ -65,7 +60,7 @@
       const eliminated = winner && winner !== sideName && winner !== "tie";
       return `
         <div class="pb-team ${selected ? "is-winner" : ""} ${eliminated ? "is-loser" : ""}">
-          <img src="${teamLogo(team)}" alt="" onerror="this.src='Logos/default.png'">
+          <img src="${teamLogo(team)}" alt="" onerror="this.onerror=null;this.src='Logos/trophy.svg'">
           <span class="pb-team-name">${team ? safeText(team.name || team.location || ("Team " + team.id)) : "TBD"}</span>
           <strong>${team ? score(match[sideName]?.totalPoints) : "—"}</strong>
         </div>`;
