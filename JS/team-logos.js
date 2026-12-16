@@ -82,6 +82,6 @@
     const byName = NAME_LOGOS[normalizeTeamName(team.name || team.location)];
     if (byName) return byName;
 
-    return TEAM_ID_LOGOS[Number(team.id)] || FALLBACK_LOGO;
+    return FALLBACK_LOGO;
   };
 })(window);
