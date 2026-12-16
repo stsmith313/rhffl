@@ -51,7 +51,7 @@ jobs:
           fi
 
       - name: Request GitHub Pages rebuild
-        if: steps.commit-cache.outputs.changed == 'true'
+        if: steps.commit-cache.outputs.changed == 'true' || github.event_name == 'push'
         env:
           GH_TOKEN: \${{ github.token }}
         shell: bash
