@@ -34,7 +34,14 @@
     "{CCF90ECC-D9F4-45A5-9214-E0F94EECEFC9}": "Logos/krista.png",
     "{3DEE35F6-60DB-473B-BD72-6AA4D70775E4}": "Logos/gabi.png",
     "{AB7270A6-5651-40D8-ADF1-865A76C19447}": "Logos/sam.png",
-    "{69D32236-09C6-41A6-B91F-329A4B7CA37A}": "Logos/joey.png"
+    "{69D32236-09C6-41A6-B91F-329A4B7CA37A}": "Logos/joey.png",
+    "{FA7CC1B1-E0D3-4DEC-885A-E515EA0ED9E5}": "Logos/skully.png",
+    "{435B5CE6-AC9E-4136-AF5B-E968D038DD6D}": "Logos/hayden.png",
+    "{D2883BF3-E866-4C3D-93D9-11812B765B3B}": "Logos/jason.png",
+    "{E7B6494D-51D5-4464-BCE6-083BFA728569}": "Logos/heather.png",
+    "{9D13FAB9-00EF-4D7F-93FA-B900EF4D7F3A}": "Logos/heather.png",
+    "{88D70BD4-A121-4561-970B-D4A1216561EF}": "Logos/krista.png",
+    "{B7AC758B-B40E-4098-AC75-8BB40EA09853}": "Logos/jay.png"
   });
 
   // Name-based aliases cover franchise name changes and older owner-account changes.
@@ -60,7 +67,15 @@
     "killertrav": "Logos/travis.png",
     "goldengoose": "Logos/gabi.png",
     "allendeepinthehamptons": "Logos/joey.png",
-    "allenwentdeepinthehamptons": "Logos/joey.png"
+    "allenwentdeepinthehamptons": "Logos/joey.png",
+    "teamskully": "Logos/skully.png",
+    "floridacreeper": "Logos/hayden.png",
+    "teamhenderson": "Logos/jason.png",
+    "teamhendersondot": "Logos/heather.png",
+    "whambamthankyoucam": "Logos/cam.png",
+    "kristamichaelkandm": "Logos/krista.png",
+    "2016champsfischer": "Logos/jay.png",
+    "comebackkids": "Logos/jay.png"
   });
 
   const FALLBACK_LOGO = "Logos/trophy.svg";
