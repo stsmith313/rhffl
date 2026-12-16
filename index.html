@@ -233,15 +233,14 @@
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
     <script src="JS/team-logos.js"></script>
+    <script src="JS/espn-cache.js"></script>
     <script>
         const leagueId = 467985;
         const seasonId = 2026;
-        const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${seasonId}/segments/0/leagues/${leagueId}?view=mDraftDetail&view=mTeam`;
 
         async function loadDraftOrder() {
             try {
-                const response = await fetch(url);
-                const data = await response.json();
+                const data = await getRHFLSeasonData(seasonId);
 
                 const draftPicks = data.draftDetail.picks
                     .filter(p => p.roundId === 1)
