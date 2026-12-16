@@ -51,7 +51,30 @@
     return value == null ? "—" : Number(value).toFixed(2);
   }
 
-  function matchupCard(match) {
+  function getPlayoffSeeds(games) {
+    // ESPN's six-team bracket is ordered by bracket slot in the first playoff period:
+    // two byes (#1/#2), then #3 vs #6 and #4 vs #5.
+    const firstPeriod = Math.min(...games.map(game => Number(game.matchupPeriodId)));
+    const openingGames = games
+      .filter(game => Number(game.matchupPeriodId) === firstPeriod)
+      .filter(game => game.home?.teamId || game.away?.teamId);
+    const seeds = new Map();
+    const byes = openingGames.filter(game => game.home?.teamId && !game.away?.teamId);
+    const matchups = openingGames.filter(game => game.home?.teamId && game.away?.teamId);
+
+    byes.slice(0, 2).forEach((game, index) => seeds.set(game.home.teamId, index + 1));
+    if (matchups[0]) {
+      seeds.set(matchups[0].home.teamId, 3);
+      seeds.set(matchups[0].away.teamId, 6);
+    }
+    if (matchups[1]) {
+      seeds.set(matchups[1].home.teamId, 4);
+      seeds.set(matchups[1].away.teamId, 5);
+    }
+    return seeds;
+  }
+
+  function matchupCard(match, seeds) {
     const home = teamById(match.home?.teamId);
     const away = teamById(match.away?.teamId);
     const winner = getWinner(match);
@@ -61,6 +84,7 @@
       const eliminated = winner && winner !== sideName && winner !== "tie";
       return `
         <div class="pb-team ${selected ? "is-winner" : ""} ${eliminated ? "is-loser" : ""}">
+          ${team ? `<span class="pb-seed">#${seeds.get(team.id) ?? "—"}</span>` : '<span class="pb-seed"></span>'}
           <img src="${teamLogo(team)}" alt="" onerror="this.onerror=null;this.src='Logos/trophy.svg'">
           <span class="pb-team-name">${team ? safeText(team.name || team.location || ("Team " + team.id)) : "TBD"}</span>
           <strong>${team ? score(match[sideName]) : "—"}</strong>
@@ -109,6 +133,7 @@
       return;
     }
 
+    const seeds = activeTier === "WINNERS_BRACKET" ? getPlayoffSeeds(playoffGames) : new Map();
     const periods = [...new Set(playoffGames.map(m => Number(m.matchupPeriodId)))].sort((a,b) => a-b);
     bracketRoot.innerHTML = periods.map((period, index) => {
       const games = playoffGames.filter(m => Number(m.matchupPeriodId) === period);
@@ -118,7 +143,7 @@
       return `
         <section class="pb-round">
           <h3>${title}</h3>
-          <div class="pb-round-games">${games.map(matchupCard).join("")}</div>
+          <div class="pb-round-games">${games.map(match => matchupCard(match, seeds)).join("")}</div>
         </section>`;
     }).join("");
   }
