@@ -1,20 +1,16 @@
 const LEAGUE_ID = "467985";
 const SEASON_ID = 2026;
-const REFRESH_INTERVAL = 60 * 1000; // 1 minute
+const REFRESH_INTERVAL = 15 * 60 * 1000; // Refresh the local snapshot every 15 minutes
 
 let currentWeek = 15; // <-- Force starting week here
 
 // --- Fetch and render matchups ---
 async function fetchMatchups(leagueId, seasonId, week) {
-  const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${seasonId}/segments/0/leagues/${leagueId}?view=mMatchup&view=mTeam&scoringPeriodId=${week}`;
   const container = document.getElementById("matchups");
   container.classList.add("fade-out");
 
   try {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error("Failed to fetch data");
-
-    const data = await response.json();
+    const data = await getRHFLSeasonData(seasonId);
     const matchups = data.schedule.filter((m) => m.matchupPeriodId === week);
     const teams = data.teams;
 
