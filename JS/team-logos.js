@@ -52,6 +52,7 @@
     "allenwentdeepinthehamptons": "Logos/joey.png",
 
     "teamskully": "Logos/skully.png",
+    "cputeam2": "Logos/skully.png",
     "floridacreeper": "Logos/hayden.png",
 
     "teamhenderson": "Logos/jason.png",
