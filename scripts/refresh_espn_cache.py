@@ -117,6 +117,91 @@ def write_if_changed(year: int, payload: dict) -> bool:
     return True
 
 
+
+def compact_side(side: dict | None) -> dict | None:
+    if not isinstance(side, dict):
+        return None
+
+    compact = {
+        "teamId": side.get("teamId"),
+        "totalPoints": side.get("totalPoints"),
+    }
+
+    roster = side.get("rosterForCurrentScoringPeriod")
+    if isinstance(roster, dict):
+        compact["rosterForCurrentScoringPeriod"] = {
+            "appliedStatTotal": roster.get("appliedStatTotal")
+        }
+
+    return compact
+
+
+def compact_payload(payload: dict) -> dict:
+    """Keep only fields consumed by the RHFL website."""
+    teams = []
+    for team in payload.get("teams", []):
+        record = team.get("record") if isinstance(team.get("record"), dict) else {}
+        overall = record.get("overall") if isinstance(record.get("overall"), dict) else {}
+        teams.append({
+            "id": team.get("id"),
+            "name": team.get("name"),
+            "nickname": team.get("nickname"),
+            "location": team.get("location"),
+            "owners": team.get("owners") or [],
+            "divisionId": team.get("divisionId"),
+            "record": {
+                "overall": {
+                    key: overall.get(key)
+                    for key in ("wins", "losses", "ties", "pointsFor", "pointsAgainst")
+                    if key in overall
+                }
+            }
+        })
+
+    members = [
+        {
+            key: member.get(key)
+            for key in ("id", "firstName", "lastName")
+            if key in member
+        }
+        for member in payload.get("members", [])
+        if isinstance(member, dict)
+    ]
+
+    schedule = []
+    for matchup in payload.get("schedule", []):
+        if not isinstance(matchup, dict):
+            continue
+        schedule.append({
+            "id": matchup.get("id"),
+            "matchupPeriodId": matchup.get("matchupPeriodId"),
+            "playoffTierType": matchup.get("playoffTierType"),
+            "winner": matchup.get("winner"),
+            "home": compact_side(matchup.get("home")),
+            "away": compact_side(matchup.get("away")),
+        })
+
+    draft_detail = payload.get("draftDetail") or {}
+    draft_picks = [
+        {
+            key: pick.get(key)
+            for key in ("roundId", "roundPickNumber", "teamId")
+            if key in pick
+        }
+        for pick in draft_detail.get("picks", [])
+        if isinstance(pick, dict) and pick.get("roundId") == 1
+    ]
+
+    return {
+        "seasonId": payload.get("seasonId"),
+        "scoringPeriodId": payload.get("scoringPeriodId"),
+        "teams": teams,
+        "members": members,
+        "schedule": schedule,
+        "draftDetail": {"picks": draft_picks},
+    }
+
+
 def main() -> int:
     # Current season: required. Keep the prior cache intact if ESPN is unavailable.
     current = fetch_season(CURRENT_SEASON, CURRENT_VIEWS)
@@ -152,7 +237,7 @@ def main() -> int:
                 item["away"] = live_item.get("away", item.get("away"))
         merged.append(item)
     current["schedule"] = merged
-    write_if_changed(CURRENT_SEASON, current)
+    write_if_changed(CURRENT_SEASON, compact_payload(current))
 
     # Historical brackets are effectively static, so fetch each season only once.
     for year in HISTORICAL_SEASONS:
@@ -162,7 +247,7 @@ def main() -> int:
         try:
             time.sleep(1.5)
             historical = fetch_season(year, HISTORICAL_VIEWS)
-            write_if_changed(year, historical)
+            write_if_changed(year, compact_payload(historical))
         except Exception as error:  # One old season should not block the current cache.
             print(f"::warning::Could not create historical cache for {year}: {error}")
 
