@@ -4,23 +4,6 @@ async function fetchStandings() {
 
     const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${seasonID}/segments/0/leagues/${leagueId}?view=mTeam&view=mStandings`;
 
-    // Map team IDs to local logo filenames
-    const teamLogoMap = {
-        1: "ridge.png",
-        3: "kevin.png",
-        4: "josiah.png",
-        5: "scott.png",
-        10: "chandler.png",
-        12: "garrett.png",
-        13: "spencer.png",
-        16: "krista.png",
-        18: "gabi.png",
-        20: "joey.png",
-        19: "sam.png",
-        15: "chris.png"
-        // Add or update team IDs and filenames here
-    };
-
     try {
         const response = await fetch(url);
         const data = await response.json();
@@ -49,7 +32,7 @@ async function fetchStandings() {
                 pf,
                 margin,
                 // Use custom mapping for logos:
-                logoFile: teamLogoMap[team.id] || "default.png"
+                logoFile: getRHFLTeamLogo(team.id)
             };
 
             if (!divisions[divisionName]) {
@@ -97,8 +80,8 @@ function renderStandings(divisions, seasonID) {
                 <div class="column">
                     <div class="top">
                         <div class="team-link">
-                            <img src="Logos/${team.logoFile}" alt="${team.name} Logo" class="standing-img" 
-                                 onerror="this.onerror=null;this.src='Logos/default.png';" />
+                            <img src="${team.logoFile}" alt="${team.name} Logo" class="standing-img" 
+                                 onerror="this.onerror=null;this.src='Logos/trophy.svg';" />
                             <span class="team-name">${team.name}</span>
                         </div>
                     </div>
