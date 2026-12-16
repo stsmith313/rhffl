@@ -1,26 +1,67 @@
 // Shared local RHFL team-logo map.
-// Prefer persistent ESPN owner IDs and historical team names because ESPN team IDs
-// are not guaranteed to remain the same between seasons.
+// Resolve by historical team name first, then any owner/member ID.
+// ESPN team IDs change between seasons and must never be used as a global logo key.
 (function (window) {
   "use strict";
 
-  const TEAM_ID_LOGOS = Object.freeze({
-    1: "Logos/ridge.png",
-    3: "Logos/kevin.png",
-    4: "Logos/josiah.png",
-    5: "Logos/scott.png",
-    10: "Logos/chandler.png",
-    12: "Logos/garrett.png",
-    13: "Logos/spencer.png",
-    15: "Logos/chris.png",
-    16: "Logos/krista.png",
-    18: "Logos/gabi.png",
-    19: "Logos/sam.png",
-    20: "Logos/joey.png"
+  const FALLBACK_LOGO = "Logos/trophy.svg";
+
+  function normalizeTeamName(name) {
+    return String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  }
+
+  // Team-name aliases collected from every cached league season (2019–2026).
+  // Name matching comes before owner matching because a member can co-manage
+  // or inherit a team whose franchise name/logo is different from their own.
+  const NAME_LOGOS = Object.freeze({
+    "theheartbreakkids": "Logos/ridge.png",
+
+    "keepmericagreat": "Logos/kevin.png",
+    "teammerica": "Logos/kevin.png",
+
+    "teamlexiandjojo": "Logos/josiah.png",
+    "teamswayzecrazy": "Logos/josiah.png",
+    "theterminators": "Logos/josiah.png",
+
+    "bigpotato": "Logos/scott.png",
+    "moustachesevilempire": "Logos/scott.png",
+
+    "swansonsarmy": "Logos/chandler.png",
+    "straightedgesociety": "Logos/chandler.png",
+    "thecerebralassassins": "Logos/chandler.png",
+
+    "themoneyteam": "Logos/garrett.png",
+    "thespencycle": "Logos/spencer.png",
+    "thelongbombers": "Logos/sam.png",
+
+    "ittybittysmitty": "Logos/jenna.png",
+    "ittybittysmitties": "Logos/jenna.png",
+
+    "rettspapa": "Logos/chris.png",
+    "rettlukespapa": "Logos/chris.png",
+    "papaof3": "Logos/chris.png",
+    "teambeard": "Logos/chris.png",
+
+    "happyhour": "Logos/krista.png",
+    "kristamichaelkandm": "Logos/krista.png",
+    "goldengoose": "Logos/gabi.png",
+
+    "killertrav": "Logos/travis.png",
+
+    "allendeepinthehamptons": "Logos/joey.png",
+    "allenwentdeepinthehamptons": "Logos/joey.png",
+
+    "teamskully": "Logos/skully.png",
+    "floridacreeper": "Logos/hayden.png",
+
+    "teamhenderson": "Logos/jason.png",
+    "whambamthankyoucam": "Logos/cam.png",
+    "2016champsfischer": "Logos/jay.png",
+    "comebackkids": "Logos/jay.png"
   });
 
-  // ESPN owner/member IDs persist across team-ID changes in the league.
-  // Use the primary owner ID only: some ESPN teams list co-managers as additional owners.
+  // ESPN owner/member IDs are a secondary signal. Iterate all owners because
+  // co-manager order has changed in some historical seasons.
   const OWNER_LOGOS = Object.freeze({
     "{DB2C45EF-F80D-4C68-A40E-127DBC82D0B3}": "Logos/ridge.png",
     "{AAE5BD45-6989-446D-A5BD-456989C46D92}": "Logos/kevin.png",
@@ -41,61 +82,33 @@
     "{E7B6494D-51D5-4464-BCE6-083BFA728569}": "Logos/heather.png",
     "{9D13FAB9-00EF-4D7F-93FA-B900EF4D7F3A}": "Logos/heather.png",
     "{88D70BD4-A121-4561-970B-D4A1216561EF}": "Logos/krista.png",
-    "{B7AC758B-B40E-4098-AC75-8BB40EA09853}": "Logos/jay.png"
+    "{B7AC758B-B40E-4098-AC75-8BB40EA09853}": "Logos/jay.png",
+    "{559D3229-09B1-4469-BCF9-F9D75E403DA5}": "Logos/jenna.png",
+    "{B61EACF9-C994-4384-9EAC-F9C994638459}": "Logos/travis.png",
+    "{601FE234-310E-46D4-B589-625AAB8AE06D}": "Logos/scott.png"
   });
 
-  // Name-based aliases cover franchise name changes and older owner-account changes.
-  function normalizeTeamName(name) {
-    return String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
-  }
+  window.RHFL_TEAM_LOGOS = NAME_LOGOS;
 
-  const NAME_LOGOS = Object.freeze({
-    "theheartbreakkids": "Logos/ridge.png",
-    "teammerica": "Logos/kevin.png",
-    "teamswayzecrazy": "Logos/josiah.png",
-    "theterminators": "Logos/josiah.png",
-    "moustachesevilempire": "Logos/scott.png",
-    "thecerebralassassins": "Logos/chandler.png",
-    "thelongbombers": "Logos/sam.png",
-    "themoneyteam": "Logos/garrett.png",
-    "thespencycle": "Logos/spencer.png",
-    "ittybittysmitties": "Logos/jenna.png",
-    "ittybittysmitty": "Logos/jenna.png",
-    "rettlukespapa": "Logos/chris.png",
-    "papaof3": "Logos/chris.png",
-    "happyhour": "Logos/krista.png",
-    "killertrav": "Logos/travis.png",
-    "goldengoose": "Logos/gabi.png",
-    "allendeepinthehamptons": "Logos/joey.png",
-    "allenwentdeepinthehamptons": "Logos/joey.png",
-    "teamskully": "Logos/skully.png",
-    "floridacreeper": "Logos/hayden.png",
-    "teamhenderson": "Logos/jason.png",
-    "teamhendersondot": "Logos/heather.png",
-    "whambamthankyoucam": "Logos/cam.png",
-    "kristamichaelkandm": "Logos/krista.png",
-    "2016champsfischer": "Logos/jay.png",
-    "comebackkids": "Logos/jay.png"
-  });
+  window.getRHFLTeamLogo = function (team) {
+    // A numeric ESPN team ID is season-specific and cannot identify a franchise.
+    // All callers should pass the full team object from the cached season data.
+    if (!team || typeof team !== "object") return FALLBACK_LOGO;
 
-  const FALLBACK_LOGO = "Logos/trophy.svg";
+    const rawName = String(team.name || team.location || "").trim();
 
-  window.RHFL_TEAM_LOGOS = TEAM_ID_LOGOS;
-  window.getRHFLTeamLogo = function (teamOrId) {
-    // Backwards compatible with older pages passing a numeric ESPN team ID.
-    if (teamOrId == null || typeof teamOrId !== "object") {
-      return TEAM_ID_LOGOS[Number(teamOrId)] || FALLBACK_LOGO;
-    }
+    // Two historical teams shared the Henderson name; preserve the period distinction.
+    if (rawName === "Team Henderson.") return "Logos/heather.png";
+    if (rawName === "Team Henderson") return "Logos/jason.png";
 
-    const team = teamOrId;
+    const byName = NAME_LOGOS[normalizeTeamName(rawName)];
+    if (byName) return byName;
+
     const owners = Array.isArray(team.owners) ? team.owners : [];
-    if (owners.length) {
-      const byOwner = OWNER_LOGOS[String(owners[0]).toUpperCase()];
+    for (const owner of owners) {
+      const byOwner = OWNER_LOGOS[String(owner).toUpperCase()];
       if (byOwner) return byOwner;
     }
-
-    const byName = NAME_LOGOS[normalizeTeamName(team.name || team.location)];
-    if (byName) return byName;
 
     return FALLBACK_LOGO;
   };
