@@ -53,7 +53,7 @@ jobs:
       - name: Request GitHub Pages rebuild
         if: steps.commit-cache.outputs.changed == 'true' || github.event_name == 'push'
         env:
-          GH_TOKEN: \${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           http_code=$(curl --silent --show-error \
