@@ -149,7 +149,7 @@
 
   seasonSelect.addEventListener("change", () => loadSeason(Number(seasonSelect.value)));
   $("playoff-refresh").addEventListener("click", () => loadSeason(Number(seasonSelect.value)));
-  for (let year = DEFAULT_SEASON; year >= 2018; year--) {
+  for (let year = DEFAULT_SEASON; year >= 2019; year--) {
     const option = document.createElement("option");
     option.value = year;
     option.textContent = year;
