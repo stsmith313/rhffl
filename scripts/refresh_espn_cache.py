@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 
 LEAGUE_ID = "467985"
 CURRENT_SEASON = int(os.environ.get("RHFL_SEASON", "2026"))
-HISTORICAL_SEASONS = range(2018, CURRENT_SEASON)
+HISTORICAL_SEASONS = range(2019, CURRENT_SEASON)
 OUTPUT_DIR = Path("data/espn")
 
 CURRENT_VIEWS = (
@@ -38,8 +38,12 @@ def canonical_json(value: dict) -> str:
     return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
-def fetch_season(year: int, views: tuple[str, ...]) -> dict:
-    query = urlencode([("view", view) for view in views])
+def fetch_season(
+    year: int,
+    views: tuple[str, ...],
+    extra_params: tuple[tuple[str, str], ...] = (),
+) -> dict:
+    query = urlencode([("view", view) for view in views] + list(extra_params))
     url = (
         "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/"
         f"seasons/{year}/segments/0/leagues/{LEAGUE_ID}?{query}"
@@ -116,6 +120,38 @@ def write_if_changed(year: int, payload: dict) -> bool:
 def main() -> int:
     # Current season: required. Keep the prior cache intact if ESPN is unavailable.
     current = fetch_season(CURRENT_SEASON, CURRENT_VIEWS)
+
+    # ESPN's matchup-score view has final totals for the full season. Overlay the
+    # active scoring period from mMatchup so in-progress live scores remain current.
+    current_week = int(current.get("scoringPeriodId") or 15)
+    live_week = fetch_season(
+        CURRENT_SEASON,
+        ("mMatchup", "mTeam"),
+        (("scoringPeriodId", str(current_week)),),
+    )
+    live_matchups = {
+        (
+            item.get("matchupPeriodId"),
+            (item.get("home") or {}).get("teamId"),
+            (item.get("away") or {}).get("teamId"),
+        ): item
+        for item in live_week.get("schedule", [])
+    }
+    merged = []
+    for item in current.get("schedule", []):
+        if int(item.get("matchupPeriodId") or 0) == current_week:
+            key = (
+                item.get("matchupPeriodId"),
+                (item.get("home") or {}).get("teamId"),
+                (item.get("away") or {}).get("teamId"),
+            )
+            live_item = live_matchups.get(key)
+            if live_item:
+                item = dict(item)
+                item["home"] = live_item.get("home", item.get("home"))
+                item["away"] = live_item.get("away", item.get("away"))
+        merged.append(item)
+    current["schedule"] = merged
     write_if_changed(CURRENT_SEASON, current)
 
     # Historical brackets are effectively static, so fetch each season only once.
