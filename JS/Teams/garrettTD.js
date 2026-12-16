@@ -2,7 +2,6 @@ async function fetchTeamData() {
     const leagueId = '467985';
     const seasonId = '2026';
     const teamId = 12;
-    const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${seasonId}/segments/0/leagues/${leagueId}?view=mSettings&view=mTeam&view=modular&view=mNav`;
 
     const divisionNames = {
         1: "West",
@@ -21,8 +20,7 @@ async function fetchTeamData() {
     }
 
     try {
-        const response = await fetch(url);
-        const data = await response.json();
+        const data = await getRHFLSeasonData(Number(seasonId));
 
         // Find the team object
         const team = data.teams.find(t => t.id === teamId);
