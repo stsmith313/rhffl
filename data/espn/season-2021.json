@@ -1,0 +1,8017 @@
+{
+  "draftDetail": {
+    "drafted": true,
+    "inProgress": false
+  },
+  "gameId": 1,
+  "id": 467985,
+  "members": [
+    {
+      "displayName": "Cbeard0616",
+      "firstName": "Chris",
+      "id": "{2B12E665-A98B-42B9-92E6-65A98BD2B95D}",
+      "lastName": "Beard",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "3dd1fa31-b839-376f-a0d8-b3f7f2d71bf1",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "9e1cf3d0-f02b-338e-80bc-c92d7b7a86bc",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "5fd3ee5e-74dd-31ba-b125-b7dfb2184256",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "1e19e2ae-00be-3518-9e0d-91b76c250747",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "c3d6187f-bad8-35b8-8124-1326f6c2c114",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "a002bec1-299d-3155-bbb5-61d1a6906a87",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 15,
+          "id": "44293525-289e-34c0-9696-a50af7916ad4",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "ESPNFAN6737894343",
+      "firstName": "Alexa",
+      "id": "{2BCE28C4-5197-445B-8BDB-B6BC2608FAF1}",
+      "lastName": "Thomas",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "4662704f-e2ab-3f43-b4ce-fd0df984162f",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "51ccd627-4161-3d51-8c86-1635b50de8e1",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "0948f246-d28d-31bf-80dd-f3208e60d94d",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "b113bb32-890a-38a9-a283-3c550c1c8b9f",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "5595ad74-e9a9-32fc-8ad6-a451d7dd039c",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "a28b5ffe-86b1-356d-9510-c2abbd950732",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 4,
+          "id": "5eeee2ea-e63e-3bb9-9153-21d5d6c44fa2",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "jbsmit1735985",
+      "firstName": "Jenna",
+      "id": "{559D3229-09B1-4469-BCF9-F9D75E403DA5}",
+      "lastName": "Smith",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "d715497d-ae8d-33a6-8bf1-6c128b59805d",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "de0086ae-c82c-3e32-afd1-ce2f44964ed3",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "e53f6450-be4b-3516-8524-87dc7ec82de7",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "460def4c-f94d-389c-9ed3-b3fec36d3af7",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "1d29b4d2-8557-37dc-bd87-f9b9806cc207",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "78ebca54-d8eb-3b0c-bfea-8081fdf14c08",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 14,
+          "id": "f5cc1663-3d83-3c17-9567-42d0c629146a",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "Garrettj02",
+      "firstName": "Garrett",
+      "id": "{60D5C1F2-DC7F-4159-95C1-F2DC7F3159F2}",
+      "lastName": "Jackson",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "ac1ce741-1f48-34f5-b756-57b540641596",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "cfda7131-d2ad-314e-9edd-396a5cd683a7",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "398380ef-d977-3298-b2c7-a8eecad4df88",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "d461ff6e-1c0b-37ea-a1d7-e54c1555f5a0",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "68be7042-f642-3dcc-ac06-2d47fa33fcd2",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "ffa6ac4f-2bdc-328d-b9cd-1e9588f5f473",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 12,
+          "id": "6c5901cb-edcf-3d4c-9dc5-0d26a29ac578",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "Spencer62646",
+      "firstName": "Spencer",
+      "id": "{711415AC-6F65-4D7D-9415-AC6F65FD7DF3}",
+      "lastName": "Jackson",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "2d6f38d1-26ea-374b-bf49-c3916f18f400",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "91e871ae-f2f3-3ebb-942e-32b9f51881c5",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "5eda4b98-5806-3aab-a12a-9c979e70c4ec",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "e093da19-3f52-3d8b-a396-5d3e9cb80839",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "27f1f931-ea3b-3703-811c-06a4c1d46390",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "cfdad7a5-6e15-3c1c-b232-55e8f3bbab77",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 13,
+          "id": "37552a0e-cfd2-34df-a755-fdbbb6165137",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "AquaLogger11",
+      "firstName": "Scott",
+      "id": "{7E183E0B-0397-48E4-B6BC-D49966D49813}",
+      "lastName": "Thomas",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "5eb3b3f3-27bc-3b0e-a09e-d273e1bf6b89",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "b93359db-748f-3487-898c-f273b0f277f9",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "945fbbb1-52d0-3cf1-b673-a5398e73990a",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "fb16c5df-d5e6-3e95-88a2-29810b81c763",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "623d037d-91d4-3c9a-b09e-3b0fb08f3e54",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "80bb3a85-a1e7-3974-9609-bd03d0604b88",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 5,
+          "id": "5f7dc379-4f09-30df-a996-b2b88ae4c832",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "kristaathomas@icloud.com",
+      "firstName": "Krista",
+      "id": "{88D70BD4-A121-4561-970B-D4A1216561EF}",
+      "lastName": "Thomas",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "f300af24-35a5-3fa6-8cbc-2c7159d45591",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "d31fd10a-337b-313f-957b-c4ec61bf80b2",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "1879398c-f119-3d63-a688-2b1cfa645c87",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "e4d9eeb4-bd23-3997-8532-6b8fad3f1ce1",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "03fe3cfc-a63c-3c49-9700-d3165e9a158c",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "fc801da8-80b9-3fca-a8ea-f1431b0e61d5",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 16,
+          "id": "5b8e3cff-5c2b-3a46-8037-2b647d3e7484",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "KevinGSmith234",
+      "firstName": "Kevin",
+      "id": "{AAE5BD45-6989-446D-A5BD-456989C46D92}",
+      "lastName": "Smith",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "fbd891eb-eae7-3c91-8ee9-5bcbfb4a253f",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "38c25648-1b61-3f14-aa0e-ce235cbe397a",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "e4819b24-d5d8-31eb-b27e-d49339e7f74a",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "dee2fec5-9463-37b9-bef8-82e6d76cf3c5",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "884b36ac-0202-3420-9850-143167b9b07b",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "1b4de097-8a60-3fd3-90e2-9afab3d1a36e",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 3,
+          "id": "3d39ec8e-26b4-324e-8b09-8aefa3b9d8b4",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "scchampions06",
+      "firstName": "Sam",
+      "id": "{AB7270A6-5651-40D8-ADF1-865A76C19447}",
+      "lastName": "Smith",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "7a02d9f6-98cb-345d-bc45-2ec3db5c3e0c",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "d36274d0-e07b-3a63-90b6-cbea7fc61833",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "92d53acf-b9fa-3d1d-bc4c-384d730beec3",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "5b8aa3ee-0624-3ff8-b631-54bb687ab01f",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "0fd37bc7-61ba-32be-ad3f-b258c338bf8b",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "ab86d23b-9667-3ea5-9a22-3d8e967e5237",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 11,
+          "id": "69e989cd-a070-3df4-87e9-78fb2f4e6ae2",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "Jay7F",
+      "firstName": "Jay ",
+      "id": "{B7AC758B-B40E-4098-AC75-8BB40EA09853}",
+      "lastName": "Fischer",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "2f375397-3323-3b35-8d2f-7d83dae99392",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "542dcaa0-2011-3db0-89b5-b5f4a7a0b0b9",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "4d8caca5-c14b-3193-8346-ab27e6dd14f7",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "f5ce1fe3-f5f4-3f3e-bfbb-594c7d67c02f",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "7b003a91-1964-3e49-8bb8-f82117ffe549",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "461378bd-aa1e-35b8-9426-787852854b5b",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 17,
+          "id": "441ef9eb-9662-3c4f-a05b-832562b6b478",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "jaehenn",
+      "firstName": "Jason",
+      "id": "{D2883BF3-E866-4C3D-93D9-11812B765B3B}",
+      "lastName": "Henderson",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "aeb013ac-b32e-3f25-9360-b8750b647fba",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "2ce7f2c6-17c9-3b6b-b591-6ed94de9ca0b",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "d3f1e36e-eb5b-3318-bbec-fefd25157a47",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "a4c1e70c-1801-3f88-b99f-3232b0fa64fd",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "7420dc94-1a1b-3579-a1dd-8861b6758064",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "1792549d-2028-3f33-895c-882cb4164f04",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 8,
+          "id": "b52c8bb0-fe36-3d81-a2b8-4a69e07bbfb8",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "Ridge34",
+      "firstName": "Ridge",
+      "id": "{DB2C45EF-F80D-4C68-A40E-127DBC82D0B3}",
+      "lastName": "Thomas",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "60af2c49-32c5-3715-ac74-e029b89eddf4",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "ae78c30b-4d6b-346f-8735-0edebe97518e",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "751b53e9-1ac3-3ae1-94ea-a20d4b82bd82",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "3bc44300-8035-3ddc-9d45-8ddf37f612bb",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "af09d529-a589-3603-a33b-f536156159db",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "92f759a6-6fb9-3d6a-947c-e0ca45fd6c1a",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 1,
+          "id": "b45f3715-b2bb-330f-a9bb-027685849776",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "ChandlerBeard13",
+      "firstName": "Chandler",
+      "id": "{F16E37EC-E714-45F1-AE37-ECE714B5F18E}",
+      "lastName": "Beard",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "ff4ec9e4-3835-3933-ad91-2e94dd23aa73",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "672b7299-fc15-3d3d-ace8-a8abd80e2358",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "72832b5a-ceb6-3a7b-ab7b-a02eeed697ff",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "003554e0-0e83-3186-b988-0d4a59ef8483",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "ed8b30ea-9ded-3434-b155-187533fb7b02",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "80954591-de89-35a7-8cbf-5fcf3dcb6203",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 10,
+          "id": "0f050e46-c355-316f-8982-412c11d85c41",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    },
+    {
+      "displayName": "espn71855017",
+      "firstName": "Ron",
+      "id": "{FA7CC1B1-E0D3-4DEC-885A-E515EA0ED9E5}",
+      "lastName": "Thomas",
+      "notificationSettings": [
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "25d5d75c-88c6-3f26-b74e-e179e16b883e",
+          "type": "TEAM_PLAYER_INJURY"
+        },
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "b451fe0c-ca31-3166-b4d6-47e6beacd586",
+          "type": "TEAM_PLAYER_AVAILABILITY"
+        },
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "e045f31e-1011-3b2f-a4b3-093054c59cac",
+          "type": "TEAM_PLAYER_NEWS"
+        },
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "bca0cefc-7a42-3580-9348-afdfe41d88c8",
+          "type": "TEAM_PLAYER_STARTBENCH"
+        },
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "50f5718c-7b2e-3500-a09b-a67c15c99d7f",
+          "type": "TEAM_TRADE_OFFER"
+        },
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "24ea39c0-1ace-38f0-9457-f97269d24747",
+          "type": "DRAFT"
+        },
+        {
+          "enabled": true,
+          "forId": 2,
+          "id": "255e185c-d9c1-3adc-94e0-2d6757afe3fd",
+          "type": "TEAM_MATCHUP_SCORE"
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 112.4
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 112.4
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 122.3
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 122.3
+      },
+      "id": 1,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 146.88
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 146.88
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 123.22
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 123.22
+      },
+      "id": 2,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 138.78
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 138.78
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 159.5
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 159.5
+      },
+      "id": 3,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 170.86
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 170.86
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 149.68
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 149.68
+      },
+      "id": 4,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 183.18
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 183.18
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 149.38
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 149.38
+      },
+      "id": 5,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 102.44
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 102.44
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 102.04
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 102.04
+      },
+      "id": 6,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 104.44
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 104.44
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "1": 119.92
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 119.92
+      },
+      "id": 7,
+      "matchupPeriodId": 1,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 135.52
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 135.52
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 124.88
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 124.88
+      },
+      "id": 8,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 94.8
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 94.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 111.1
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 111.1
+      },
+      "id": 9,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 105.96
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 105.96
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 123.24
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 123.24
+      },
+      "id": 10,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 110.1
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 110.1
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 151.32
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 151.32
+      },
+      "id": 11,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 153.5
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 153.5
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 164.46
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 164.46
+      },
+      "id": 12,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 190.88
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 190.88
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 145.62
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 145.62
+      },
+      "id": 13,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 101.5
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 101.5
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "2": 163.2
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 163.2
+      },
+      "id": 14,
+      "matchupPeriodId": 2,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 153.32
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 153.32
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 128.74
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 128.74
+      },
+      "id": 15,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 104.08
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 104.08
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 110.06
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 110.06
+      },
+      "id": 16,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 144.44
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 144.44
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 163.98
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 163.98
+      },
+      "id": 17,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 138.2
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 138.2
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 115.8
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 115.8
+      },
+      "id": 18,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 118.68
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 118.68
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 142.46
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 142.46
+      },
+      "id": 19,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 97.56
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 97.56
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 173.5
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 173.5
+      },
+      "id": 20,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 129.14
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 129.14
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "3": 102.68
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 102.68
+      },
+      "id": 21,
+      "matchupPeriodId": 3,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 136.3
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 136.3
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 123.9
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 123.9
+      },
+      "id": 22,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 78.56
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 78.56
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 134.26
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 134.26
+      },
+      "id": 23,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 78.34
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 78.34
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 116.32
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 116.32
+      },
+      "id": 24,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 151.48
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 151.48
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 130.52
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 130.52
+      },
+      "id": 25,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 129.9
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 129.9
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 151.56
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 151.56
+      },
+      "id": 26,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 167.88
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 167.88
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 101.08
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 101.08
+      },
+      "id": 27,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 168.38
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 168.38
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "4": 109.62
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 109.62
+      },
+      "id": 28,
+      "matchupPeriodId": 4,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 178.7
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 178.7
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 145.0
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 145.0
+      },
+      "id": 29,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 143.3
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 143.3
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 118.42
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 118.42
+      },
+      "id": 30,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 105.52
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 105.52
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 161.68
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 161.68
+      },
+      "id": 31,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 109.08
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 109.08
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 184.64
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 184.64
+      },
+      "id": 32,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 118.7
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 118.7
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 121.04
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 121.04
+      },
+      "id": 33,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 148.2
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 148.2
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 141.96
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 141.96
+      },
+      "id": 34,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 120.76
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 120.76
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "5": 170.48
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 170.48
+      },
+      "id": 35,
+      "matchupPeriodId": 5,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 134.92
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 134.92
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 149.7
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 149.7
+      },
+      "id": 36,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 108.84
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 108.84
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 71.72
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 71.72
+      },
+      "id": 37,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 161.44
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 161.44
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 143.26
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 143.26
+      },
+      "id": 38,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 169.54
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 169.54
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 144.26
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 144.26
+      },
+      "id": 39,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 108.68
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 108.68
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 135.68
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 135.68
+      },
+      "id": 40,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 137.42
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 137.42
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 140.48
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 140.48
+      },
+      "id": 41,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 185.42
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 185.42
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "6": 101.5
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 101.5
+      },
+      "id": 42,
+      "matchupPeriodId": 6,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 152.16
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 152.16
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 112.28
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 112.28
+      },
+      "id": 43,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 102.78
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 102.78
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 130.78
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 130.78
+      },
+      "id": 44,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 120.0
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 120.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 126.7
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 126.7
+      },
+      "id": 45,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 190.52
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 190.52
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 87.74
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 87.74
+      },
+      "id": 46,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 106.1
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 106.1
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 97.34
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 97.34
+      },
+      "id": 47,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 137.2
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 137.2
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 98.54
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 98.54
+      },
+      "id": 48,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 140.16
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 140.16
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "7": 105.18
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 105.18
+      },
+      "id": 49,
+      "matchupPeriodId": 7,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 109.9
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 109.9
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 132.66
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 132.66
+      },
+      "id": 50,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 99.02
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 99.02
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 128.86
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 128.86
+      },
+      "id": 51,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 147.64
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 147.64
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 111.04
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 111.04
+      },
+      "id": 52,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 164.6
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 164.6
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 120.62
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 120.62
+      },
+      "id": 53,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 117.54
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 117.54
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 106.44
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 106.44
+      },
+      "id": 54,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 124.3
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 124.3
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 95.58
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 95.58
+      },
+      "id": 55,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 83.56
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 83.56
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "8": 119.6
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 119.6
+      },
+      "id": 56,
+      "matchupPeriodId": 8,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 128.7
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 128.7
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 106.1
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 106.1
+      },
+      "id": 57,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 102.32
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 102.32
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 89.5
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 89.5
+      },
+      "id": 58,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 81.88
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 81.88
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 129.84
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 129.84
+      },
+      "id": 59,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 107.66
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 107.66
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 87.2
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 87.2
+      },
+      "id": 60,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 146.94
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 146.94
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 101.36
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 101.36
+      },
+      "id": 61,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 124.08
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 124.08
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 107.72
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 107.72
+      },
+      "id": 62,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 134.48
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 134.48
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "9": 95.54
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 95.54
+      },
+      "id": 63,
+      "matchupPeriodId": 9,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 90.24
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 90.24
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 121.1
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 121.1
+      },
+      "id": 64,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 153.22
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 153.22
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 94.02
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 94.02
+      },
+      "id": 65,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 111.5
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 111.5
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 85.92
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 85.92
+      },
+      "id": 66,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 120.82
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 120.82
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 94.96
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 94.96
+      },
+      "id": 67,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 116.82
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 116.82
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 111.98
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 111.98
+      },
+      "id": 68,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 89.16
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 89.16
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 98.72
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 98.72
+      },
+      "id": 69,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 124.92
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 124.92
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "10": 140.34
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 140.34
+      },
+      "id": 70,
+      "matchupPeriodId": 10,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 124.54
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 124.54
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 154.78
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 154.78
+      },
+      "id": 71,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 110.16
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 110.16
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 126.84
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 126.84
+      },
+      "id": 72,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 96.26
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 96.26
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 109.5
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 109.5
+      },
+      "id": 73,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 100.7
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 100.7
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 173.08
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 173.08
+      },
+      "id": 74,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 86.62
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 86.62
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 217.3
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 217.3
+      },
+      "id": 75,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 111.7
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 111.7
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 95.22
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 95.22
+      },
+      "id": 76,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 110.98
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 110.98
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "11": 91.28
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 91.28
+      },
+      "id": 77,
+      "matchupPeriodId": 11,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 113.52
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 113.52
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 105.8
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 105.8
+      },
+      "id": 78,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 122.8
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 122.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 74.12
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 74.12
+      },
+      "id": 79,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 147.48
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 147.48
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 133.82
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 133.82
+      },
+      "id": 80,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 136.92
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 136.92
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 115.88
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 115.88
+      },
+      "id": 81,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 127.8
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 127.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 161.48
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 161.48
+      },
+      "id": 82,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 95.2
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 95.2
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 97.62
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 97.62
+      },
+      "id": 83,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 79.18
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 79.18
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "12": 95.96
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 95.96
+      },
+      "id": 84,
+      "matchupPeriodId": 12,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 115.82
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 115.82
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 91.6
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 91.6
+      },
+      "id": 85,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 76.4
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 76.4
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 159.32
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 159.32
+      },
+      "id": 86,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 99.76
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 99.76
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 181.12
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 181.12
+      },
+      "id": 87,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 111.38
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 111.38
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 133.84
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 133.84
+      },
+      "id": 88,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 125.02
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 125.02
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 73.6
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 73.6
+      },
+      "id": 89,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 150.8
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 150.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 128.92
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 128.92
+      },
+      "id": 90,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 90.08
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 90.08
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "13": 112.36
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 112.36
+      },
+      "id": 91,
+      "matchupPeriodId": 13,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 108.28
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 108.28
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 127.82
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 127.82
+      },
+      "id": 92,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 99.98
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 99.98
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 83.02
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 83.02
+      },
+      "id": 93,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 110.62
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 110.62
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 141.36
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 141.36
+      },
+      "id": 94,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 94.7
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 94.7
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 119.5
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 119.5
+      },
+      "id": 95,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 175.66
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 175.66
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 201.68
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 201.68
+      },
+      "id": 96,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 193.56
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 193.56
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 121.74
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 121.74
+      },
+      "id": 97,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 130.4
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 130.4
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "14": 117.24
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 117.24
+      },
+      "id": 98,
+      "matchupPeriodId": 14,
+      "playoffTierType": "NONE",
+      "winner": "AWAY"
+    },
+    {
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 145.24
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 145.24
+      },
+      "id": 99,
+      "matchupPeriodId": 15,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 117.02
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 117.02
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 136.82
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 136.82
+      },
+      "id": 100,
+      "matchupPeriodId": 15,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 122.38
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 122.38
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 124.98
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 124.98
+      },
+      "id": 101,
+      "matchupPeriodId": 15,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "HOME"
+    },
+    {
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 94.62
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 94.62
+      },
+      "id": 102,
+      "matchupPeriodId": 15,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "UNDECIDED"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 115.88
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 115.88
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 64.02
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 64.02
+      },
+      "id": 103,
+      "matchupPeriodId": 15,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 67.94
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 67.94
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 137.12
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 137.12
+      },
+      "id": 104,
+      "matchupPeriodId": 15,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 118.8
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 118.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 86.1
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 86.1
+      },
+      "id": 105,
+      "matchupPeriodId": 15,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 73.32
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 73.32
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "15": 124.12
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 124.12
+      },
+      "id": 106,
+      "matchupPeriodId": 15,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 176.6
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 176.6
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 131.32
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 131.32
+      },
+      "id": 107,
+      "matchupPeriodId": 16,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 142.16
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 142.16
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 145.28
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 145.28
+      },
+      "id": 108,
+      "matchupPeriodId": 16,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 110.56
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 110.56
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 136.1
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 136.1
+      },
+      "id": 109,
+      "matchupPeriodId": 16,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 100.8
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 100.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 144.0
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 144.0
+      },
+      "id": 110,
+      "matchupPeriodId": 16,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 111.0
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 111.0
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 106.64
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 106.64
+      },
+      "id": 111,
+      "matchupPeriodId": 16,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 117.26
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 117.26
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 53.04
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 53.04
+      },
+      "id": 112,
+      "matchupPeriodId": 16,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 146.84
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 146.84
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "16": 100.88
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 100.88
+      },
+      "id": 113,
+      "matchupPeriodId": 16,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 176.88
+        },
+        "teamId": 2,
+        "tiebreak": 0.0,
+        "totalPoints": 176.88,
+        "totalPointsLive": 176.88
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 116.94
+        },
+        "teamId": 4,
+        "tiebreak": 0.0,
+        "totalPoints": 116.94,
+        "totalPointsLive": 116.94
+      },
+      "id": 114,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 94.3
+        },
+        "teamId": 12,
+        "tiebreak": 0.0,
+        "totalPoints": 94.3,
+        "totalPointsLive": 94.3
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 121.44
+        },
+        "teamId": 1,
+        "tiebreak": 0.0,
+        "totalPoints": 121.44,
+        "totalPointsLive": 121.44
+      },
+      "id": 115,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 101.44
+        },
+        "teamId": 14,
+        "tiebreak": 0.0,
+        "totalPoints": 101.44,
+        "totalPointsLive": 101.44
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 125.2
+        },
+        "teamId": 16,
+        "tiebreak": 0.0,
+        "totalPoints": 125.2,
+        "totalPointsLive": 125.2
+      },
+      "id": 116,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 86.4
+        },
+        "teamId": 11,
+        "tiebreak": 0.0,
+        "totalPoints": 86.4,
+        "totalPointsLive": 86.4
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 58.26
+        },
+        "teamId": 17,
+        "tiebreak": 0.0,
+        "totalPoints": 58.26,
+        "totalPointsLive": 58.26
+      },
+      "id": 117,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "AWAY"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 106.8
+        },
+        "teamId": 3,
+        "tiebreak": 0.0,
+        "totalPoints": 106.8,
+        "totalPointsLive": 106.8
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 117.64
+        },
+        "teamId": 10,
+        "tiebreak": 0.0,
+        "totalPoints": 117.64,
+        "totalPointsLive": 117.64
+      },
+      "id": 118,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 125.62
+        },
+        "teamId": 15,
+        "tiebreak": 0.0,
+        "totalPoints": 125.62,
+        "totalPointsLive": 125.62
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 181.16
+        },
+        "teamId": 13,
+        "tiebreak": 0.0,
+        "totalPoints": 181.16,
+        "totalPointsLive": 181.16
+      },
+      "id": 119,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    },
+    {
+      "away": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 84.6
+        },
+        "teamId": 8,
+        "tiebreak": 0.0,
+        "totalPoints": 84.6,
+        "totalPointsLive": 84.6
+      },
+      "home": {
+        "adjustment": 0.0,
+        "cumulativeScore": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "cumulativeScoreLive": {
+          "losses": 0,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 0
+        },
+        "eliminationMatchupPeriod": 0,
+        "pointsByScoringPeriod": {
+          "17": 103.4
+        },
+        "teamId": 5,
+        "tiebreak": 0.0,
+        "totalPoints": 103.4,
+        "totalPointsLive": 103.4
+      },
+      "id": 120,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "HOME"
+    }
+  ],
+  "scoringPeriodId": 19,
+  "seasonId": 2021,
+  "segmentId": 0,
+  "settings": {
+    "acquisitionSettings": {
+      "acquisitionBudget": 100,
+      "acquisitionLimit": -1,
+      "acquisitionType": "WAIVERS_TRADITIONAL",
+      "finalPlaceTransactionEligible": 0,
+      "isUsingAcquisitionBudget": true,
+      "matchupAcquisitionLimit": 0.0,
+      "matchupLimitPerScoringPeriod": false,
+      "minimumBid": 1,
+      "transactionLockingEnabled": false,
+      "waiverHours": 24,
+      "waiverOrderReset": true,
+      "waiverProcessDays": [
+        "MONDAY",
+        "THURSDAY",
+        "SUNDAY",
+        "WEDNESDAY",
+        "SATURDAY",
+        "FRIDAY"
+      ],
+      "waiverProcessHour": 11
+    },
+    "draftSettings": {
+      "auctionBudget": 200,
+      "availableDate": 1629581400000,
+      "date": 1629585000000,
+      "isTradingEnabled": false,
+      "keeperCount": 0,
+      "keeperCountFuture": 0,
+      "keeperOrderType": "TRADITIONAL",
+      "leagueSubType": "NONE",
+      "orderType": "MANUAL",
+      "pickOrder": [
+        1,
+        2,
+        12,
+        4,
+        3,
+        16,
+        15,
+        8,
+        5,
+        11,
+        10,
+        13,
+        14,
+        17
+      ],
+      "timePerSelection": 60,
+      "type": "SNAKE"
+    },
+    "financeSettings": {
+      "entryFee": 0.0,
+      "miscFee": 0.0,
+      "perLoss": 0.0,
+      "perTrade": 0.0,
+      "playerAcquisition": 0.0,
+      "playerDrop": 0.0,
+      "playerMoveToActive": 0.0,
+      "playerMoveToIR": 0.0
+    },
+    "isAutoReactivate": false,
+    "isCustomizable": true,
+    "isPublic": true,
+    "name": "Rock Hill Fantasy League",
+    "restrictionType": "NONE",
+    "rosterSettings": {
+      "autoPilotTypeSupported": "NONE",
+      "isBenchUnlimited": true,
+      "isUsingUndroppableList": true,
+      "lineupLocktimeType": "INDIVIDUAL_GAME",
+      "lineupSlotCounts": {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 0,
+        "4": 2,
+        "5": 0,
+        "6": 1,
+        "7": 1,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 1,
+        "17": 1,
+        "18": 0,
+        "19": 0,
+        "20": 5,
+        "21": 0,
+        "22": 0,
+        "23": 1,
+        "24": 0
+      },
+      "lineupSlotStatLimits": {},
+      "moveLimit": -1,
+      "positionLimits": {
+        "0": 0,
+        "1": -1,
+        "2": -1,
+        "3": -1,
+        "4": -1,
+        "5": 3,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 3,
+        "17": -1
+      },
+      "rosterLocktimeType": "INDIVIDUAL_GAME",
+      "universeIds": [
+        0
+      ]
+    },
+    "scheduleSettings": {
+      "consolationLadderDisabled": false,
+      "divisions": [
+        {
+          "id": 1,
+          "name": "NFC",
+          "size": 7
+        },
+        {
+          "id": 2,
+          "name": "AFC",
+          "size": 7
+        }
+      ],
+      "matchupPeriodCount": 14,
+      "matchupPeriodLength": 1,
+      "matchupPeriods": {
+        "1": [
+          1
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          3
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          5
+        ],
+        "6": [
+          6
+        ],
+        "7": [
+          7
+        ],
+        "8": [
+          8
+        ],
+        "9": [
+          9
+        ],
+        "10": [
+          10
+        ],
+        "11": [
+          11
+        ],
+        "12": [
+          12
+        ],
+        "13": [
+          13
+        ],
+        "14": [
+          14
+        ],
+        "15": [
+          15
+        ],
+        "16": [
+          16
+        ],
+        "17": [
+          17
+        ]
+      },
+      "periodTypeId": 1,
+      "playoffMatchupPeriodLength": 1,
+      "playoffReseed": false,
+      "playoffSeedingRule": "TOTAL_POINTS_SCORED",
+      "playoffSeedingRuleBy": 0,
+      "playoffTeamCount": 6,
+      "proSeasonType": "REGULAR",
+      "variablePlayoffMatchupPeriodLength": false
+    },
+    "scoringSettings": {
+      "allowOutOfPositionScoring": false,
+      "homeTeamBonus": 0,
+      "matchupTieRule": "NONE",
+      "matchupTieRuleBy": 0,
+      "playerRankType": "PPR",
+      "playoffHomeTeamBonus": 0,
+      "playoffMatchupTieRule": "NONE",
+      "playoffMatchupTieRuleBy": 0,
+      "scoringItems": [
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 5.0
+          },
+          "statId": 89
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 4.0
+          },
+          "statId": 90
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -1.0
+          },
+          "statId": 123
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 2.0,
+          "pointsOverrides": {
+            "16": 2.0
+          },
+          "statId": 206
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -3.0
+          },
+          "statId": 133
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "statId": 25
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 1.0,
+          "pointsOverrides": {
+            "16": 1.0
+          },
+          "statId": 209
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 1.0,
+          "statId": 53
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -5.0
+          },
+          "statId": 134
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -6.0
+          },
+          "statId": 135
+        },
+        {
+          "isReverseItem": true,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": -2.0,
+          "statId": 72
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 2.0
+          },
+          "statId": 95
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -7.0
+          },
+          "statId": 136
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "pointsOverrides": {
+            "16": 6.0
+          },
+          "statId": 93
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 2.0
+          },
+          "statId": 98
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 3.0
+          },
+          "statId": 91
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 2.0
+          },
+          "statId": 96
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 2.0,
+          "statId": 19
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "statId": 43
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 2.0
+          },
+          "statId": 97
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "pointsOverrides": {
+            "16": 6.0
+          },
+          "statId": 102
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 4.0,
+          "statId": 4
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "pointsOverrides": {
+            "16": 6.0
+          },
+          "statId": 103
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.1,
+          "statId": 24
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "pointsOverrides": {
+            "16": 6.0
+          },
+          "statId": 101
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "statId": 63
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 3.0,
+          "statId": 80
+        },
+        {
+          "isReverseItem": true,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": -2.0,
+          "statId": 20
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 6.0,
+          "pointsOverrides": {
+            "16": 6.0
+          },
+          "statId": 104
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 2.0,
+          "statId": 26
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 4.0,
+          "statId": 77
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 5.0
+          },
+          "statId": 128
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 1.0
+          },
+          "statId": 92
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 1.0
+          },
+          "statId": 99
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -5.0
+          },
+          "statId": 125
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.04,
+          "statId": 3
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -3.0
+          },
+          "statId": 124
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": -1.0
+          },
+          "statId": 132
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 1.0,
+          "statId": 86
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.1,
+          "statId": 42
+        },
+        {
+          "isReverseItem": true,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": -1.0,
+          "statId": 85
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 3.0
+          },
+          "statId": 129
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 2.0,
+          "statId": 44
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 5.0,
+          "statId": 201
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 0.0,
+          "pointsOverrides": {
+            "16": 2.0
+          },
+          "statId": 130
+        },
+        {
+          "isReverseItem": false,
+          "leagueRanking": 0.0,
+          "leagueTotal": 0.0,
+          "points": 5.0,
+          "statId": 198
+        }
+      ],
+      "scoringType": "H2H_POINTS"
+    },
+    "size": 14,
+    "tradeSettings": {
+      "allowOutOfUniverse": false,
+      "deadlineDate": 1638518400000,
+      "max": -1,
+      "revisionHours": 24,
+      "vetoVotesRequired": 0
+    }
+  },
+  "status": {
+    "activatedDate": 1621106146443,
+    "createdAsLeagueType": 0,
+    "currentLeagueType": 0,
+    "currentMatchupPeriod": 17,
+    "finalScoringPeriod": 17,
+    "firstScoringPeriod": 1,
+    "isActive": true,
+    "isExpired": false,
+    "isFull": true,
+    "isPlayoffMatchupEdited": false,
+    "isToBeDeleted": false,
+    "isViewable": true,
+    "isWaiverOrderEdited": false,
+    "latestScoringPeriod": 19,
+    "previousSeasons": [
+      2018,
+      2019,
+      2020
+    ],
+    "standingsUpdateDate": 1641814633942,
+    "teamsJoined": 14,
+    "transactionScoringPeriod": 19,
+    "waiverLastExecutionDate": 1642064603966,
+    "waiverProcessStatus": {
+      "2021-09-15T07:53:29.101+00:00": 12,
+      "2021-09-17T09:48:58.080+00:00": 1,
+      "2021-09-22T07:56:05.797+00:00": 5,
+      "2021-09-23T07:33:30.159+00:00": 2,
+      "2021-09-29T07:41:48.053+00:00": 8,
+      "2021-10-06T08:26:05.793+00:00": 8,
+      "2021-10-07T07:16:53.673+00:00": 1,
+      "2021-10-08T07:49:09.622+00:00": 1,
+      "2021-10-13T07:02:44.887+00:00": 6,
+      "2021-10-14T07:36:20.299+00:00": 1,
+      "2021-10-15T07:23:49.850+00:00": 1,
+      "2021-10-20T07:52:12.988+00:00": 5,
+      "2021-10-22T07:00:42.769+00:00": 1,
+      "2021-10-27T07:48:08.313+00:00": 6,
+      "2021-10-28T08:32:54.091+00:00": 1,
+      "2021-11-03T07:23:44.291+00:00": 7,
+      "2021-11-10T08:59:37.861+00:00": 1,
+      "2021-11-11T09:08:22.771+00:00": 1,
+      "2021-11-17T08:48:37.281+00:00": 5,
+      "2021-11-18T08:36:25.495+00:00": 1,
+      "2021-11-24T09:38:29.467+00:00": 4,
+      "2021-12-01T08:13:44.104+00:00": 4,
+      "2021-12-03T09:27:16.341+00:00": 1,
+      "2021-12-08T08:49:10.559+00:00": 1,
+      "2021-12-15T09:31:54.236+00:00": 3,
+      "2021-12-23T08:21:29.172+00:00": 2,
+      "2021-12-29T08:19:34.668+00:00": 1,
+      "2021-12-31T09:39:23.873+00:00": 1
+    }
+  },
+  "teams": [
+    {
+      "abbrev": "HBK",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 4,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 1,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://i.pinimg.com/originals/10/49/e4/1049e4c02bfee52457077b7c6e07150d.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "The Heartbreak Kids",
+      "owners": [
+        "{DB2C45EF-F80D-4C68-A40E-127DBC82D0B3}"
+      ],
+      "playoffSeed": 1,
+      "points": 1938.32,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{DB2C45EF-F80D-4C68-A40E-127DBC82D0B3}",
+      "rankCalculatedFinal": 3,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.625,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 5
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 3,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 4
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 0,
+          "percentage": 1.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 6,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 6
+        },
+        "overall": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.7857142857142857,
+          "pointsAgainst": 1590.78,
+          "pointsFor": 1938.32,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 11
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 100,
+        "acquisitions": 46,
+        "drops": 45,
+        "matchupAcquisitionTotals": {
+          "1": 2,
+          "2": 5,
+          "3": 3,
+          "4": 2,
+          "5": 3,
+          "6": 3,
+          "7": 5,
+          "8": 2,
+          "9": 1,
+          "10": 2,
+          "11": 3,
+          "12": 2,
+          "13": 2,
+          "14": 2,
+          "15": 2,
+          "16": 2
+        },
+        "misc": 0,
+        "moveToActive": 62,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 8
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 2.0,
+        "130": 2.0,
+        "3": 7852.0,
+        "4": 50.0,
+        "132": 2.0,
+        "133": 2.0,
+        "134": 1.0,
+        "198": 5.0,
+        "135": 1.0,
+        "72": 6.0,
+        "136": 1.0,
+        "201": 0.0,
+        "77": 6.0,
+        "206": 0.0,
+        "80": 16.0,
+        "209": 0.0,
+        "19": 6.0,
+        "20": 22.0,
+        "85": 4.0,
+        "86": 38.0,
+        "24": 2538.0,
+        "25": 23.0,
+        "89": 1.0,
+        "26": 1.0,
+        "90": 0.0,
+        "91": 3.0,
+        "92": 3.0,
+        "93": 1.0,
+        "95": 10.0,
+        "96": 4.0,
+        "97": 2.0,
+        "98": 1.0,
+        "99": 33.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 1.0,
+        "104": 0.0,
+        "42": 5002.0,
+        "43": 29.0,
+        "44": 1.0,
+        "53": 447.0,
+        "123": 2.0,
+        "124": 0.0,
+        "125": 1.0,
+        "63": 0.0
+      },
+      "waiverRank": 14
+    },
+    {
+      "abbrev": "RON",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 9,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 2,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/core/Mascots/mascots-2.svg",
+      "logoType": "VECTOR",
+      "name": "Team Skully",
+      "owners": [
+        "{FA7CC1B1-E0D3-4DEC-885A-E515EA0ED9E5}"
+      ],
+      "playoffSeed": 4,
+      "points": 1914.34,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{FA7CC1B1-E0D3-4DEC-885A-E515EA0ED9E5}",
+      "rankCalculatedFinal": 1,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 4,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 6
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 1,
+          "percentage": 0.8,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        },
+        "overall": {
+          "gamesBack": 1.0,
+          "losses": 4,
+          "percentage": 0.7142857142857143,
+          "pointsAgainst": 1772.8000000000002,
+          "pointsFor": 1914.34,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 10
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 77,
+        "acquisitions": 80,
+        "drops": 78,
+        "matchupAcquisitionTotals": {
+          "2": 5,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 5,
+          "7": 10,
+          "8": 4,
+          "9": 3,
+          "10": 3,
+          "11": 7,
+          "12": 3,
+          "13": 4,
+          "14": 2,
+          "15": 3,
+          "16": 1,
+          "17": 3
+        },
+        "misc": 0,
+        "moveToActive": 150,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 7
+      },
+      "valuesByStat": {
+        "128": 1.0,
+        "129": 2.0,
+        "130": 3.0,
+        "3": 9911.0,
+        "4": 73.0,
+        "132": 3.0,
+        "133": 1.0,
+        "134": 2.0,
+        "198": 5.0,
+        "135": 0.0,
+        "72": 9.0,
+        "136": 0.0,
+        "201": 1.0,
+        "77": 12.0,
+        "206": 0.0,
+        "80": 16.0,
+        "209": 0.0,
+        "19": 1.0,
+        "20": 22.0,
+        "85": 2.0,
+        "86": 32.0,
+        "24": 2229.0,
+        "25": 20.0,
+        "89": 0.0,
+        "26": 0.0,
+        "90": 2.0,
+        "91": 3.0,
+        "92": 3.0,
+        "93": 1.0,
+        "95": 14.0,
+        "96": 8.0,
+        "97": 2.0,
+        "98": 0.0,
+        "99": 57.0,
+        "101": 1.0,
+        "102": 0.0,
+        "103": 1.0,
+        "104": 0.0,
+        "42": 4783.0,
+        "43": 33.0,
+        "44": 2.0,
+        "53": 462.0,
+        "123": 4.0,
+        "124": 0.0,
+        "125": 1.0,
+        "63": 0.0
+      },
+      "waiverRank": 11
+    },
+    {
+      "abbrev": "MERI",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 11,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 3,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://g.espncdn.com/s/ffllm/logos/CrazyHelmets-ToddDetwiler/Helmets_04.svg",
+      "logoType": "VECTOR",
+      "name": "Keep  'Merica Great",
+      "owners": [
+        "{AAE5BD45-6989-446D-A5BD-456989C46D92}"
+      ],
+      "playoffSeed": 12,
+      "points": 1547.36,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{AAE5BD45-6989-446D-A5BD-456989C46D92}",
+      "rankCalculatedFinal": 10,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 4,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 6,
+          "percentage": 0.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 6,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 0
+        },
+        "overall": {
+          "gamesBack": 7.0,
+          "losses": 10,
+          "percentage": 0.2857142857142857,
+          "pointsAgainst": 2000.4799999999998,
+          "pointsFor": 1547.36,
+          "streakLength": 6,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 0,
+        "acquisitions": 7,
+        "drops": 7,
+        "matchupAcquisitionTotals": {
+          "3": 1,
+          "5": 1,
+          "7": 1,
+          "12": 2,
+          "16": 1
+        },
+        "misc": 0,
+        "moveToActive": 33,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 2
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 2.0,
+        "130": 2.0,
+        "3": 4376.0,
+        "4": 22.0,
+        "132": 4.0,
+        "133": 3.0,
+        "134": 1.0,
+        "198": 4.0,
+        "135": 0.0,
+        "72": 16.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 6.0,
+        "206": 0.0,
+        "80": 21.0,
+        "209": 0.0,
+        "19": 2.0,
+        "20": 16.0,
+        "85": 2.0,
+        "86": 45.0,
+        "24": 2936.0,
+        "25": 38.0,
+        "89": 0.0,
+        "26": 0.0,
+        "90": 0.0,
+        "91": 4.0,
+        "92": 2.0,
+        "93": 0.0,
+        "95": 17.0,
+        "96": 6.0,
+        "97": 0.0,
+        "98": 0.0,
+        "99": 47.0,
+        "101": 0.0,
+        "102": 1.0,
+        "103": 0.0,
+        "104": 0.0,
+        "42": 4199.0,
+        "43": 22.0,
+        "44": 0.0,
+        "53": 368.0,
+        "123": 1.0,
+        "124": 1.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 3
+    },
+    {
+      "abbrev": "TSC",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 5,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 4,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://i.pinimg.com/originals/b6/ca/1f/b6ca1fd92b1d0ceb88b1b1619130af78.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "Team Swayze Crazy",
+      "owners": [
+        "{2BCE28C4-5197-445B-8BDB-B6BC2608FAF1}"
+      ],
+      "playoffSeed": 2,
+      "points": 2016.22,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{2BCE28C4-5197-445B-8BDB-B6BC2608FAF1}",
+      "rankCalculatedFinal": 2,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 2,
+          "percentage": 0.6,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        },
+        "division": {
+          "gamesBack": 0.0,
+          "losses": 1,
+          "percentage": 0.8333333333333334,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 5,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 5
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 6
+        },
+        "overall": {
+          "gamesBack": 2.0,
+          "losses": 5,
+          "percentage": 0.6428571428571429,
+          "pointsAgainst": 1790.7,
+          "pointsFor": 2016.22,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 9
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 100,
+        "acquisitions": 37,
+        "drops": 37,
+        "matchupAcquisitionTotals": {
+          "4": 1,
+          "5": 2,
+          "6": 1,
+          "8": 1,
+          "9": 3,
+          "10": 4,
+          "11": 5,
+          "12": 4,
+          "13": 7,
+          "14": 2,
+          "15": 2,
+          "16": 4,
+          "17": 1
+        },
+        "misc": 0,
+        "moveToActive": 81,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 1
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 0.0,
+        "130": 4.0,
+        "3": 8256.0,
+        "4": 61.0,
+        "132": 4.0,
+        "133": 1.0,
+        "134": 1.0,
+        "198": 3.0,
+        "135": 0.0,
+        "72": 11.0,
+        "136": 0.0,
+        "201": 1.0,
+        "77": 1.0,
+        "206": 0.0,
+        "80": 17.0,
+        "209": 0.0,
+        "19": 2.0,
+        "20": 17.0,
+        "85": 5.0,
+        "86": 54.0,
+        "24": 2775.0,
+        "25": 19.0,
+        "89": 0.0,
+        "26": 2.0,
+        "90": 1.0,
+        "91": 4.0,
+        "92": 2.0,
+        "93": 0.0,
+        "95": 15.0,
+        "96": 11.0,
+        "97": 0.0,
+        "98": 0.0,
+        "99": 40.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 2.0,
+        "104": 0.0,
+        "42": 4937.0,
+        "43": 35.0,
+        "44": 0.0,
+        "53": 419.0,
+        "123": 4.0,
+        "124": 0.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 13
+    },
+    {
+      "abbrev": "SPUD",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 2,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 5,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://nettv4u.com/imagine/20-03-2020/sam-elliott.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "Big Potato",
+      "owners": [
+        "{7E183E0B-0397-48E4-B6BC-D49966D49813}"
+      ],
+      "playoffSeed": 10,
+      "points": 1599.14,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{7E183E0B-0397-48E4-B6BC-D49966D49813}",
+      "rankCalculatedFinal": 13,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 2,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 2
+        },
+        "division": {
+          "gamesBack": 2.0,
+          "losses": 3,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 7,
+          "percentage": 0.3,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 5,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        },
+        "overall": {
+          "gamesBack": 6.0,
+          "losses": 9,
+          "percentage": 0.35714285714285715,
+          "pointsAgainst": 1760.1999999999998,
+          "pointsFor": 1599.14,
+          "streakLength": 3,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 5
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 97,
+        "acquisitions": 17,
+        "drops": 17,
+        "matchupAcquisitionTotals": {
+          "3": 2,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 2,
+          "9": 2,
+          "10": 4,
+          "11": 2
+        },
+        "misc": 0,
+        "moveToActive": 57,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 5
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 0.0,
+        "130": 3.0,
+        "3": 6538.0,
+        "4": 33.0,
+        "132": 5.0,
+        "133": 1.0,
+        "134": 1.0,
+        "198": 5.0,
+        "135": 1.0,
+        "72": 12.0,
+        "136": 1.0,
+        "201": 0.0,
+        "77": 7.0,
+        "206": 0.0,
+        "80": 15.0,
+        "209": 0.0,
+        "19": 1.0,
+        "20": 27.0,
+        "85": 6.0,
+        "86": 36.0,
+        "24": 2399.0,
+        "25": 20.0,
+        "89": 0.0,
+        "26": 2.0,
+        "90": 1.0,
+        "91": 4.0,
+        "92": 2.0,
+        "93": 0.0,
+        "95": 11.0,
+        "96": 8.0,
+        "97": 2.0,
+        "98": 0.0,
+        "99": 33.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 2.0,
+        "104": 1.0,
+        "42": 4261.0,
+        "43": 21.0,
+        "44": 3.0,
+        "53": 371.0,
+        "123": 3.0,
+        "124": 1.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 5
+    },
+    {
+      "abbrev": "HEND",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 13,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 8,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+      "logoType": "VECTOR",
+      "name": "Team Henderson",
+      "owners": [
+        "{D2883BF3-E866-4C3D-93D9-11812B765B3B}"
+      ],
+      "playoffSeed": 11,
+      "points": 1561.16,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{D2883BF3-E866-4C3D-93D9-11812B765B3B}",
+      "rankCalculatedFinal": 14,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 5,
+          "percentage": 0.2857142857142857,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 3,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 2
+        },
+        "division": {
+          "gamesBack": 2.0,
+          "losses": 3,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 4,
+          "percentage": 0.42857142857142855,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 3,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 3
+        },
+        "overall": {
+          "gamesBack": 6.0,
+          "losses": 9,
+          "percentage": 0.35714285714285715,
+          "pointsAgainst": 1749.54,
+          "pointsFor": 1561.16,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 5
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 0,
+        "acquisitions": 5,
+        "drops": 5,
+        "matchupAcquisitionTotals": {
+          "6": 3,
+          "10": 1,
+          "11": 1
+        },
+        "misc": 0,
+        "moveToActive": 21,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 0
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 0.0,
+        "130": 2.0,
+        "3": 3356.0,
+        "4": 21.0,
+        "132": 5.0,
+        "133": 2.0,
+        "134": 1.0,
+        "198": 3.0,
+        "135": 1.0,
+        "72": 9.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 7.0,
+        "206": 0.0,
+        "80": 18.0,
+        "209": 0.0,
+        "19": 2.0,
+        "20": 13.0,
+        "85": 5.0,
+        "86": 22.0,
+        "24": 2709.0,
+        "25": 22.0,
+        "89": 0.0,
+        "26": 0.0,
+        "90": 0.0,
+        "91": 2.0,
+        "92": 3.0,
+        "93": 1.0,
+        "95": 11.0,
+        "96": 8.0,
+        "97": 2.0,
+        "98": 0.0,
+        "99": 52.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 0.0,
+        "104": 0.0,
+        "42": 4876.0,
+        "43": 33.0,
+        "44": 3.0,
+        "53": 367.0,
+        "123": 0.0,
+        "124": 4.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 4
+    },
+    {
+      "abbrev": "PUNK",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 6,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 10,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://i.pinimg.com/originals/77/ff/8e/77ff8edf0e64f672da6f0cdfb4794b06.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "Straight Edge Society",
+      "owners": [
+        "{F16E37EC-E714-45F1-AE37-ECE714B5F18E}"
+      ],
+      "playoffSeed": 9,
+      "points": 1784.6399999999999,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{F16E37EC-E714-45F1-AE37-ECE714B5F18E}",
+      "rankCalculatedFinal": 9,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.5714285714285714,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        },
+        "division": {
+          "gamesBack": 4.0,
+          "losses": 5,
+          "percentage": 0.16666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 4,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 1
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 5,
+          "percentage": 0.2857142857142857,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 2
+        },
+        "overall": {
+          "gamesBack": 5.0,
+          "losses": 8,
+          "percentage": 0.42857142857142855,
+          "pointsAgainst": 1836.92,
+          "pointsFor": 1784.6399999999999,
+          "streakLength": 3,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 6
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 100,
+        "acquisitions": 25,
+        "drops": 23,
+        "matchupAcquisitionTotals": {
+          "1": 1,
+          "2": 1,
+          "4": 3,
+          "5": 2,
+          "6": 3,
+          "7": 1,
+          "8": 1,
+          "9": 2,
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "13": 2
+        },
+        "misc": 0,
+        "moveToActive": 41,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 5
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 1.0,
+        "130": 2.0,
+        "3": 7730.0,
+        "4": 46.0,
+        "132": 2.0,
+        "133": 2.0,
+        "134": 0.0,
+        "198": 3.0,
+        "135": 0.0,
+        "72": 9.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 3.0,
+        "206": 0.0,
+        "80": 22.0,
+        "209": 0.0,
+        "19": 5.0,
+        "20": 22.0,
+        "85": 4.0,
+        "86": 54.0,
+        "24": 3056.0,
+        "25": 28.0,
+        "89": 0.0,
+        "26": 4.0,
+        "90": 1.0,
+        "91": 2.0,
+        "92": 2.0,
+        "93": 0.0,
+        "95": 12.0,
+        "96": 11.0,
+        "97": 0.0,
+        "98": 0.0,
+        "99": 35.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 1.0,
+        "104": 0.0,
+        "42": 4054.0,
+        "43": 27.0,
+        "44": 1.0,
+        "53": 413.0,
+        "123": 3.0,
+        "124": 1.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 6
+    },
+    {
+      "abbrev": "SMIT",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 7,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 11,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://i.imgur.com/mvmVaFk.png",
+      "logoType": "CUSTOM_VALID",
+      "name": "The Long Bombers",
+      "owners": [
+        "{AB7270A6-5651-40D8-ADF1-865A76C19447}"
+      ],
+      "playoffSeed": 13,
+      "points": 1565.4999999999998,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{AB7270A6-5651-40D8-ADF1-865A76C19447}",
+      "rankCalculatedFinal": 7,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 5,
+          "percentage": 0.375,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 3
+        },
+        "division": {
+          "gamesBack": 2.0,
+          "losses": 3,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 3
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 6,
+          "percentage": 0.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 6,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 0
+        },
+        "overall": {
+          "gamesBack": 8.0,
+          "losses": 11,
+          "percentage": 0.21428571428571427,
+          "pointsAgainst": 1811.06,
+          "pointsFor": 1565.4999999999998,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 100,
+        "acquisitions": 48,
+        "drops": 47,
+        "matchupAcquisitionTotals": {
+          "2": 4,
+          "3": 2,
+          "4": 2,
+          "5": 5,
+          "6": 2,
+          "8": 3,
+          "9": 7,
+          "10": 3,
+          "11": 1,
+          "12": 3,
+          "13": 1,
+          "14": 6,
+          "15": 4,
+          "16": 1
+        },
+        "misc": 0,
+        "moveToActive": 107,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 3
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 2.0,
+        "130": 6.0,
+        "3": 5095.0,
+        "4": 30.0,
+        "132": 4.0,
+        "133": 4.0,
+        "134": 0.0,
+        "198": 5.0,
+        "135": 0.0,
+        "72": 13.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 7.0,
+        "206": 0.0,
+        "80": 15.0,
+        "209": 0.0,
+        "19": 2.0,
+        "20": 17.0,
+        "85": 2.0,
+        "86": 39.0,
+        "24": 2915.0,
+        "25": 13.0,
+        "89": 1.0,
+        "26": 1.0,
+        "90": 0.0,
+        "91": 3.0,
+        "92": 5.0,
+        "93": 0.0,
+        "95": 19.0,
+        "96": 6.0,
+        "97": 1.0,
+        "98": 0.0,
+        "99": 41.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 2.0,
+        "104": 0.0,
+        "42": 4214.0,
+        "43": 24.0,
+        "44": 3.0,
+        "53": 412.0,
+        "123": 2.0,
+        "124": 0.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 2
+    },
+    {
+      "abbrev": "TMT",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 12,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 12,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://ih1.redbubble.net/image.496548598.8459/flat,550x550,075,f.u1.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "The Money Team",
+      "owners": [
+        "{60D5C1F2-DC7F-4159-95C1-F2DC7F3159F2}"
+      ],
+      "playoffSeed": 3,
+      "points": 2057.84,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{60D5C1F2-DC7F-4159-95C1-F2DC7F3159F2}",
+      "rankCalculatedFinal": 4,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 2,
+          "percentage": 0.75,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 6
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 4
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 4
+        },
+        "overall": {
+          "gamesBack": 1.0,
+          "losses": 4,
+          "percentage": 0.7142857142857143,
+          "pointsAgainst": 1767.7599999999998,
+          "pointsFor": 2057.84,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 10
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 100,
+        "acquisitions": 37,
+        "drops": 36,
+        "matchupAcquisitionTotals": {
+          "2": 4,
+          "3": 3,
+          "4": 5,
+          "5": 4,
+          "6": 1,
+          "7": 5,
+          "8": 2,
+          "9": 1,
+          "10": 2,
+          "11": 1,
+          "12": 2,
+          "13": 2,
+          "14": 1,
+          "15": 1,
+          "16": 2
+        },
+        "misc": 0,
+        "moveToActive": 68,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 3
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 0.0,
+        "130": 4.0,
+        "3": 8222.0,
+        "4": 67.0,
+        "132": 6.0,
+        "133": 1.0,
+        "134": 2.0,
+        "198": 2.0,
+        "135": 0.0,
+        "72": 13.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 6.0,
+        "206": 0.0,
+        "80": 19.0,
+        "209": 0.0,
+        "19": 2.0,
+        "20": 30.0,
+        "85": 8.0,
+        "86": 44.0,
+        "24": 4014.0,
+        "25": 32.0,
+        "89": 0.0,
+        "26": 1.0,
+        "90": 0.0,
+        "91": 4.0,
+        "92": 6.0,
+        "93": 0.0,
+        "95": 15.0,
+        "96": 12.0,
+        "97": 2.0,
+        "98": 0.0,
+        "99": 32.0,
+        "101": 1.0,
+        "102": 0.0,
+        "103": 2.0,
+        "104": 1.0,
+        "42": 4720.0,
+        "43": 30.0,
+        "44": 2.0,
+        "53": 412.0,
+        "123": 1.0,
+        "124": 2.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 12
+    },
+    {
+      "abbrev": "SJ",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 8,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 13,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://i.imgur.com/TnKwiFq.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "The Spencycle",
+      "owners": [
+        "{711415AC-6F65-4D7D-9415-AC6F65FD7DF3}"
+      ],
+      "playoffSeed": 7,
+      "points": 1773.04,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{711415AC-6F65-4D7D-9415-AC6F65FD7DF3}",
+      "rankCalculatedFinal": 11,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        },
+        "division": {
+          "gamesBack": 3.0,
+          "losses": 4,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.625,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 5
+        },
+        "overall": {
+          "gamesBack": 3.0,
+          "losses": 6,
+          "percentage": 0.5714285714285714,
+          "pointsAgainst": 1601.3400000000001,
+          "pointsFor": 1773.04,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 8
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 37,
+        "acquisitions": 12,
+        "drops": 12,
+        "matchupAcquisitionTotals": {
+          "2": 2,
+          "3": 1,
+          "4": 1,
+          "6": 2,
+          "7": 1,
+          "9": 3,
+          "14": 1
+        },
+        "misc": 0,
+        "moveToActive": 46,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 0
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 2.0,
+        "130": 10.0,
+        "3": 8029.0,
+        "4": 56.0,
+        "132": 4.0,
+        "133": 0.0,
+        "134": 1.0,
+        "198": 4.0,
+        "135": 0.0,
+        "72": 6.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 6.0,
+        "206": 0.0,
+        "80": 13.0,
+        "209": 0.0,
+        "19": 3.0,
+        "20": 18.0,
+        "85": 5.0,
+        "86": 41.0,
+        "24": 2392.0,
+        "25": 21.0,
+        "89": 2.0,
+        "26": 0.0,
+        "90": 1.0,
+        "91": 3.0,
+        "92": 4.0,
+        "93": 0.0,
+        "95": 19.0,
+        "96": 11.0,
+        "97": 1.0,
+        "98": 0.0,
+        "99": 38.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 1.0,
+        "104": 0.0,
+        "42": 4685.0,
+        "43": 23.0,
+        "44": 2.0,
+        "53": 382.0,
+        "123": 2.0,
+        "124": 1.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 8
+    },
+    {
+      "abbrev": "Rett",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 3,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 14,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "Https://I.Imgur.com/Ar9sUBY.jpg",
+      "logoType": "CUSTOM_VALID",
+      "name": "Itty Bitty Smitty",
+      "owners": [
+        "{559D3229-09B1-4469-BCF9-F9D75E403DA5}"
+      ],
+      "playoffSeed": 6,
+      "points": 1660.46,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{559D3229-09B1-4469-BCF9-F9D75E403DA5}",
+      "rankCalculatedFinal": 6,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 3,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 3
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 4
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 2,
+          "percentage": 0.75,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 6
+        },
+        "overall": {
+          "gamesBack": 2.0,
+          "losses": 5,
+          "percentage": 0.6428571428571429,
+          "pointsAgainst": 1648.7199999999998,
+          "pointsFor": 1660.46,
+          "streakLength": 2,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 9
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 100,
+        "acquisitions": 8,
+        "drops": 8,
+        "matchupAcquisitionTotals": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "5": 1,
+          "6": 4
+        },
+        "misc": 0,
+        "moveToActive": 36,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 0
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 3.0,
+        "130": 4.0,
+        "3": 6721.0,
+        "4": 34.0,
+        "132": 2.0,
+        "133": 1.0,
+        "134": 0.0,
+        "198": 2.0,
+        "135": 0.0,
+        "72": 10.0,
+        "136": 1.0,
+        "201": 0.0,
+        "77": 10.0,
+        "206": 0.0,
+        "80": 16.0,
+        "209": 0.0,
+        "19": 3.0,
+        "20": 18.0,
+        "85": 3.0,
+        "86": 46.0,
+        "24": 2872.0,
+        "25": 27.0,
+        "89": 0.0,
+        "26": 0.0,
+        "90": 0.0,
+        "91": 4.0,
+        "92": 1.0,
+        "93": 1.0,
+        "95": 8.0,
+        "96": 8.0,
+        "97": 1.0,
+        "98": 1.0,
+        "99": 35.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 0.0,
+        "104": 0.0,
+        "42": 4218.0,
+        "43": 26.0,
+        "44": 2.0,
+        "53": 380.0,
+        "123": 4.0,
+        "124": 1.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 9
+    },
+    {
+      "abbrev": "BEAR",
+      "currentProjectedRank": 0,
+      "divisionId": 1,
+      "draftDayProjectedRank": 14,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 15,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/MickeyAndDonald-Disney/Disney-02.svg",
+      "logoType": "VECTOR",
+      "name": "Rett's Papa",
+      "owners": [
+        "{2B12E665-A98B-42B9-92E6-65A98BD2B95D}"
+      ],
+      "playoffSeed": 14,
+      "points": 1467.1400000000003,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{2B12E665-A98B-42B9-92E6-65A98BD2B95D}",
+      "rankCalculatedFinal": 12,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 6,
+          "percentage": 0.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 6,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 0
+        },
+        "division": {
+          "gamesBack": 4.0,
+          "losses": 5,
+          "percentage": 0.16666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 1
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 6,
+          "percentage": 0.25,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "overall": {
+          "gamesBack": 9.0,
+          "losses": 12,
+          "percentage": 0.14285714285714285,
+          "pointsAgainst": 1762.1799999999998,
+          "pointsFor": 1467.1400000000003,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 1,
+        "acquisitions": 19,
+        "drops": 19,
+        "matchupAcquisitionTotals": {
+          "4": 1,
+          "5": 2,
+          "6": 2,
+          "7": 3,
+          "8": 1,
+          "9": 1,
+          "10": 3,
+          "11": 1,
+          "12": 2,
+          "14": 2
+        },
+        "misc": 0,
+        "moveToActive": 45,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 2
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 0.0,
+        "130": 7.0,
+        "3": 8473.0,
+        "4": 58.0,
+        "132": 2.0,
+        "133": 3.0,
+        "134": 1.0,
+        "198": 6.0,
+        "135": 0.0,
+        "72": 6.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 5.0,
+        "206": 0.0,
+        "80": 15.0,
+        "209": 0.0,
+        "19": 1.0,
+        "20": 33.0,
+        "85": 4.0,
+        "86": 50.0,
+        "24": 1801.0,
+        "25": 14.0,
+        "89": 0.0,
+        "26": 0.0,
+        "90": 0.0,
+        "91": 4.0,
+        "92": 0.0,
+        "93": 0.0,
+        "95": 7.0,
+        "96": 14.0,
+        "97": 0.0,
+        "98": 0.0,
+        "99": 45.0,
+        "101": 0.0,
+        "102": 0.0,
+        "103": 1.0,
+        "104": 0.0,
+        "42": 3769.0,
+        "43": 18.0,
+        "44": 1.0,
+        "53": 326.0,
+        "123": 3.0,
+        "124": 0.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 1
+    },
+    {
+      "abbrev": "MKS",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 1,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 16,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/HelmetAlphabet-ESPN/Helmet-H.svg",
+      "logoType": "VECTOR",
+      "name": "Happy Hour!",
+      "owners": [
+        "{88D70BD4-A121-4561-970B-D4A1216561EF}"
+      ],
+      "playoffSeed": 5,
+      "points": 1939.06,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{88D70BD4-A121-4561-970B-D4A1216561EF}",
+      "rankCalculatedFinal": 5,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.625,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 5,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 5
+        },
+        "division": {
+          "gamesBack": 3.0,
+          "losses": 4,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 2,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 4
+        },
+        "overall": {
+          "gamesBack": 2.0,
+          "losses": 5,
+          "percentage": 0.6428571428571429,
+          "pointsAgainst": 1745.28,
+          "pointsFor": 1939.06,
+          "streakLength": 4,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 9
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 45,
+        "acquisitions": 15,
+        "drops": 15,
+        "matchupAcquisitionTotals": {
+          "5": 1,
+          "7": 1,
+          "10": 4,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 1,
+          "15": 2
+        },
+        "misc": 0,
+        "moveToActive": 40,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 1
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 2.0,
+        "130": 6.0,
+        "3": 6602.0,
+        "4": 32.0,
+        "132": 3.0,
+        "133": 4.0,
+        "134": 0.0,
+        "198": 7.0,
+        "135": 0.0,
+        "72": 11.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 10.0,
+        "206": 0.0,
+        "80": 18.0,
+        "209": 0.0,
+        "19": 4.0,
+        "20": 27.0,
+        "85": 5.0,
+        "86": 26.0,
+        "24": 3294.0,
+        "25": 30.0,
+        "89": 1.0,
+        "26": 1.0,
+        "90": 0.0,
+        "91": 5.0,
+        "92": 3.0,
+        "93": 0.0,
+        "95": 12.0,
+        "96": 5.0,
+        "97": 3.0,
+        "98": 0.0,
+        "99": 38.0,
+        "101": 1.0,
+        "102": 0.0,
+        "103": 1.0,
+        "104": 0.0,
+        "42": 5089.0,
+        "43": 39.0,
+        "44": 1.0,
+        "53": 474.0,
+        "123": 3.0,
+        "124": 0.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 10
+    },
+    {
+      "abbrev": "WIN!",
+      "currentProjectedRank": 0,
+      "divisionId": 2,
+      "draftDayProjectedRank": 10,
+      "eliminated": false,
+      "eliminationMatchupPeriod": 0,
+      "id": 17,
+      "isActive": false,
+      "isTransactionLocked": false,
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/Blockparty-RobbHars/blockplayers-06.svg",
+      "logoType": "VECTOR",
+      "name": "2016 Champs Fischer",
+      "owners": [
+        "{B7AC758B-B40E-4098-AC75-8BB40EA09853}"
+      ],
+      "playoffSeed": 8,
+      "points": 1655.96,
+      "pointsAdjusted": 0.0,
+      "pointsDelta": 0.0,
+      "primaryOwner": "{B7AC758B-B40E-4098-AC75-8BB40EA09853}",
+      "rankCalculatedFinal": 8,
+      "rankFinal": 0,
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 3,
+          "percentage": 0.625,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 3,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 5
+        },
+        "division": {
+          "gamesBack": 3.0,
+          "losses": 4,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 4,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 3,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 2
+        },
+        "overall": {
+          "gamesBack": 4.0,
+          "losses": 7,
+          "percentage": 0.5,
+          "pointsAgainst": 1642.4199999999998,
+          "pointsFor": 1655.96,
+          "streakLength": 3,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 7
+        }
+      },
+      "transactionCounter": {
+        "acquisitionBudgetSpent": 94,
+        "acquisitions": 13,
+        "drops": 13,
+        "matchupAcquisitionTotals": {
+          "2": 2,
+          "4": 3,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "13": 1,
+          "14": 3
+        },
+        "misc": 0,
+        "moveToActive": 46,
+        "moveToIR": 0,
+        "paid": 0.0,
+        "teamCharges": 0.0,
+        "trades": 1
+      },
+      "valuesByStat": {
+        "128": 0.0,
+        "129": 0.0,
+        "130": 7.0,
+        "3": 8060.0,
+        "4": 45.0,
+        "132": 4.0,
+        "133": 2.0,
+        "134": 0.0,
+        "198": 1.0,
+        "135": 1.0,
+        "72": 15.0,
+        "136": 0.0,
+        "201": 0.0,
+        "77": 8.0,
+        "206": 0.0,
+        "80": 10.0,
+        "209": 0.0,
+        "19": 4.0,
+        "20": 27.0,
+        "85": 4.0,
+        "86": 26.0,
+        "24": 2660.0,
+        "25": 17.0,
+        "89": 0.0,
+        "26": 3.0,
+        "90": 3.0,
+        "91": 1.0,
+        "92": 5.0,
+        "93": 2.0,
+        "95": 22.0,
+        "96": 8.0,
+        "97": 4.0,
+        "98": 0.0,
+        "99": 44.0,
+        "101": 1.0,
+        "102": 0.0,
+        "103": 3.0,
+        "104": 1.0,
+        "42": 4027.0,
+        "43": 25.0,
+        "44": 2.0,
+        "53": 361.0,
+        "123": 2.0,
+        "124": 1.0,
+        "125": 0.0,
+        "63": 0.0
+      },
+      "waiverRank": 7
+    }
+  ],
+  "_rhflCacheUpdatedAt": "2026-12-16T20:51:59Z"
+}
