@@ -19345,7 +19345,8 @@
                       "seasonId": 2026,
                       "statSourceId": 1,
                       "statSplitTypeId": 1,
-                      "stats": {}
+                      "stats": {},
+                      "variance": {}
                     }
                   ]
                 }
@@ -19644,7 +19645,8 @@
                       "seasonId": 2026,
                       "statSourceId": 1,
                       "statSplitTypeId": 1,
-                      "stats": {}
+                      "stats": {},
+                      "variance": {}
                     }
                   ]
                 }
@@ -25832,5 +25834,5 @@
       "waiverRank": 3
     }
   ],
-  "_rhflCacheUpdatedAt": "2026-12-16T20:51:52Z"
+  "_rhflCacheUpdatedAt": "2026-12-16T20:52:41Z"
 }
