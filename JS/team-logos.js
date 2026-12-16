@@ -53,7 +53,7 @@
     "themoneyteam": "Logos/garrett.png",
     "thespencycle": "Logos/spencer.png",
     "ittybittysmitties": "Logos/jenna.png",
-    "ittybittysmitties": "Logos/jenna.png",
+    "ittybittysmitty": "Logos/jenna.png",
     "rettlukespapa": "Logos/chris.png",
     "papaof3": "Logos/chris.png",
     "happyhour": "Logos/krista.png",
