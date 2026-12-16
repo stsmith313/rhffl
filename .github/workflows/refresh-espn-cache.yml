@@ -1,0 +1,74 @@
+name: Refresh RHFL ESPN cache
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/refresh-espn-cache.yml"
+      - "scripts/refresh_espn_cache.py"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: refresh-rhfl-espn-cache
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch current league data and missing historical brackets
+        env:
+          RHFL_SEASON: "2026"
+        run: python3 scripts/refresh_espn_cache.py
+
+      - name: Commit updated cache files
+        id: commit-cache
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/espn
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "The cache is unchanged; no Pages rebuild is needed."
+          else
+            git commit -m "Refresh cached ESPN league data"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Request GitHub Pages rebuild
+        if: steps.commit-cache.outputs.changed == 'true'
+        env:
+          GH_TOKEN: \${{ github.token }}
+        shell: bash
+        run: |
+          http_code=$(curl --silent --show-error \
+            --output /tmp/pages-build-response.json \
+            --write-out "%{http_code}" \
+            --request POST \
+            --header "Accept: application/vnd.github+json" \
+            --header "Authorization: Bearer $GH_TOKEN" \
+            --header "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/pages/builds")
+
+          cat /tmp/pages-build-response.json || true
+          if [[ "$http_code" -lt 200 || "$http_code" -ge 300 ]]; then
+            echo "GitHub Pages rebuild request failed with HTTP $http_code."
+            exit 1
+          fi
+
+          echo "GitHub Pages rebuild requested successfully."
