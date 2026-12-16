@@ -46,6 +46,8 @@ jobs:
             echo "The cache is unchanged; no Pages rebuild is needed."
           else
             git commit -m "Refresh cached ESPN league data"
+            # Incorporate any site edits pushed while this cache job was running.
+            git pull --rebase origin main
             git push origin HEAD:main
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
