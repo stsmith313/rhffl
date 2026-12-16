@@ -16,8 +16,9 @@
 .pb-round-games{display:flex;flex-direction:column;justify-content:space-around;gap:24px;flex:1}
 .pb-game{background:#fff;border:1px solid #dedede;border-radius:10px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.06);position:relative}
 .pb-game-meta{display:flex;justify-content:space-between;background:#f5f5f5;padding:8px 12px;font-size:.68rem;font-weight:900;letter-spacing:.09em;color:#777}
-.pb-team{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:9px;padding:12px;border-bottom:1px solid #eee;min-height:58px}
+.pb-team{display:grid;grid-template-columns:28px 34px minmax(0,1fr) auto;align-items:center;gap:9px;padding:12px;border-bottom:1px solid #eee;min-height:58px}
 .pb-team:last-child{border-bottom:0}
+.pb-seed{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;border-radius:6px;background:#f0f0f0;color:#555;font-size:.7rem;font-weight:900;font-variant-numeric:tabular-nums}
 .pb-team img{width:32px;height:32px;object-fit:contain}
 .pb-team-name{font-size:.88rem;font-weight:800;overflow-wrap:anywhere}
 .pb-team strong{font-variant-numeric:tabular-nums;font-size:.9rem}
