@@ -38,15 +38,16 @@
     if (winner === "TIE") return "tie";
     if (winner === "BYE") return "home";
     if (winner === "UNDECIDED") return null;
-    const home = match.home?.totalPoints;
-    const away = match.away?.totalPoints;
+    const home = match.home?.rosterForCurrentScoringPeriod?.appliedStatTotal ?? match.home?.totalPoints;
+    const away = match.away?.rosterForCurrentScoringPeriod?.appliedStatTotal ?? match.away?.totalPoints;
     if (home == null || away == null || (Number(home) === 0 && Number(away) === 0)) return null;
     if (Number(home) > Number(away)) return "home";
     if (Number(away) > Number(home)) return "away";
     return "tie";
   }
 
-  function score(value) {
+  function score(side) {
+    const value = side?.rosterForCurrentScoringPeriod?.appliedStatTotal ?? side?.totalPoints;
     return value == null ? "—" : Number(value).toFixed(2);
   }
 
@@ -62,7 +63,7 @@
         <div class="pb-team ${selected ? "is-winner" : ""} ${eliminated ? "is-loser" : ""}">
           <img src="${teamLogo(team)}" alt="" onerror="this.onerror=null;this.src='Logos/trophy.svg'">
           <span class="pb-team-name">${team ? safeText(team.name || team.location || ("Team " + team.id)) : "TBD"}</span>
-          <strong>${team ? score(match[sideName]?.totalPoints) : "—"}</strong>
+          <strong>${team ? score(match[sideName]) : "—"}</strong>
         </div>`;
     };
     const period = match.matchupPeriodId;
