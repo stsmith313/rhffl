@@ -123,13 +123,10 @@
   }
 
   async function loadSeason(year) {
-    status.textContent = "Loading ESPN playoff data…";
+    status.textContent = "Loading cached playoff data…";
     bracketRoot.innerHTML = "";
-    const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${year}/segments/0/leagues/${LEAGUE_ID}?view=mMatchupScore&view=mTeam&view=mSettings`;
     try {
-      const response = await fetch(url);
-      if (!response.ok) throw new Error("ESPN returned HTTP " + response.status);
-      const data = await response.json();
+      const data = await getRHFLSeasonData(year);
       if (!Array.isArray(data.schedule) || !Array.isArray(data.teams)) throw new Error("ESPN did not return schedule/team data. Check that the league is public.");
       const schedule = data.schedule;
       const tiers = new Set(schedule.map(m => tierName(m.playoffTierType)).filter(Boolean));
@@ -142,11 +139,11 @@
       cached = {teams:data.teams, schedule};
       renderTierTabs(tiers);
       renderBracket();
-      status.textContent = year + " season · " + data.teams.length + " teams · Updated from ESPN";
+      status.textContent = year + " season · " + data.teams.length + " teams · " + (data._rhflCacheUpdatedAt ? "Cache updated " + new Date(data._rhflCacheUpdatedAt).toLocaleString() : "Using shared cache");
     } catch (error) {
       console.error("Playoff bracket error:", error);
       status.textContent = "Unable to load playoff data.";
-      bracketRoot.innerHTML = '<div class="pb-empty">Could not retrieve the ESPN league schedule. If the league is private, ESPN may require authentication.</div>';
+      bracketRoot.innerHTML = '<div class="pb-empty">Could not retrieve the cached league schedule. If the league is private, ESPN may require authentication.</div>';
     }
   }
 
@@ -160,5 +157,5 @@
     seasonSelect.appendChild(option);
   }
   loadSeason(DEFAULT_SEASON);
-  setInterval(() => loadSeason(Number(seasonSelect.value)), 120000);
+  setInterval(() => loadSeason(Number(seasonSelect.value)), 15 * 60 * 1000);
 })();
