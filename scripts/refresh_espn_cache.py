@@ -243,6 +243,11 @@ def main() -> int:
     for year in HISTORICAL_SEASONS:
         destination = OUTPUT_DIR / f"season-{year}.json"
         if destination.exists():
+            try:
+                existing = json.loads(destination.read_text(encoding="utf-8"))
+                write_if_changed(year, compact_payload(existing))
+            except Exception as error:
+                print(f"::warning::Could not compact historical cache for {year}: {error}")
             continue
         try:
             time.sleep(1.5)
