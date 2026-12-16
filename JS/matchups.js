@@ -41,12 +41,8 @@ async function fetchMatchups(leagueId, seasonId, week) {
         awayTeam?.record?.overall?.losses ?? 0
       }`;
 
-      const homeScore = (
-        home.rosterForCurrentScoringPeriod?.appliedStatTotal ?? 0
-      ).toFixed(2);
-      const awayScore = (
-        away.rosterForCurrentScoringPeriod?.appliedStatTotal ?? 0
-      ).toFixed(2);
+      const homeScore = Number(home.totalPoints ?? home.rosterForCurrentScoringPeriod?.appliedStatTotal ?? 0).toFixed(2);
+      const awayScore = Number(away.totalPoints ?? away.rosterForCurrentScoringPeriod?.appliedStatTotal ?? 0).toFixed(2);
 
       const homeLogo = getRHFLTeamLogo(home.teamId);
       const awayLogo = getRHFLTeamLogo(away.teamId);
