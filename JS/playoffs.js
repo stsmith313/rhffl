@@ -28,7 +28,7 @@
   }
 
   function teamLogo(team) {
-    return getRHFLTeamLogo(team?.id);
+    return getRHFLTeamLogo(team);
   }
 
   function getWinner(match) {
