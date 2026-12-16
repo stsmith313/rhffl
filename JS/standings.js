@@ -1,12 +1,10 @@
 async function fetchStandings() {
     const leagueId = 467985;
-    const seasonID = new Date().getFullYear();
+    const seasonID = 2026;
 
-    const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${seasonID}/segments/0/leagues/${leagueId}?view=mTeam&view=mStandings`;
 
     try {
-        const response = await fetch(url);
-        const data = await response.json();
+        const data = await getRHFLSeasonData(seasonID);
 
         const divisions = {};
         const divisionMap = {
