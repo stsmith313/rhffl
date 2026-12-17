@@ -23,61 +23,81 @@ async function fetchMatchups(leagueId, seasonId, week) {
     // Clear old matchups
     container.innerHTML = "";
 
-    // Build matchup cards
+    // Build matchup cards (ESPN represents first-round byes with away: null).
     matchups.forEach((matchup) => {
       const home = matchup.home;
       const away = matchup.away;
+      const isBye = !!home && !away;
 
-      const homeTeam = teams.find((t) => t.id === home.teamId);
-      const awayTeam = teams.find((t) => t.id === away.teamId);
+      const homeTeam = home ? teams.find((t) => t.id === home.teamId) : null;
+      const awayTeam = away ? teams.find((t) => t.id === away.teamId) : null;
 
-      const homeName = homeTeam?.name || "Unnamed";
-      const awayName = awayTeam?.name || "Unnamed";
+      const homeName = homeTeam?.name || (home ? "Unnamed" : "TBD");
+      const awayName = awayTeam?.name || (away ? "Unnamed" : "BYE");
 
-      const homeRec = `${homeTeam?.record?.overall?.wins ?? 0}-${
-        homeTeam?.record?.overall?.losses ?? 0
-      }`;
-      const awayRec = `${awayTeam?.record?.overall?.wins ?? 0}-${
-        awayTeam?.record?.overall?.losses ?? 0
-      }`;
+      const homeRec = homeTeam
+        ? `${homeTeam.record?.overall?.wins ?? 0}-${homeTeam.record?.overall?.losses ?? 0}`
+        : "";
+      const awayRec = awayTeam
+        ? `${awayTeam.record?.overall?.wins ?? 0}-${awayTeam.record?.overall?.losses ?? 0}`
+        : "";
 
-      const homeScore = Number(home.rosterForCurrentScoringPeriod?.appliedStatTotal ?? home.totalPoints ?? 0).toFixed(2);
-      const awayScore = Number(away.rosterForCurrentScoringPeriod?.appliedStatTotal ?? away.totalPoints ?? 0).toFixed(2);
+      const homeScore = home
+        ? Number(home.rosterForCurrentScoringPeriod?.appliedStatTotal ?? home.totalPoints ?? 0).toFixed(2)
+        : "—";
+      const awayScore = away
+        ? Number(away.rosterForCurrentScoringPeriod?.appliedStatTotal ?? away.totalPoints ?? 0).toFixed(2)
+        : "—";
 
-      const homeLogo = getRHFLTeamLogo(homeTeam);
-      const awayLogo = getRHFLTeamLogo(awayTeam);
+      const homeLogo = homeTeam ? getRHFLTeamLogo(homeTeam) : "";
+      const awayLogo = awayTeam ? getRHFLTeamLogo(awayTeam) : "";
 
       let homeClass = "tie";
       let awayClass = "tie";
-      if (+homeScore > +awayScore) {
+      const hasScores = !isBye && homeScore !== "0.00" || (!isBye && awayScore !== "0.00");
+      if (hasScores && +homeScore > +awayScore) {
         homeClass = "winner";
         awayClass = "loser";
-      } else if (+homeScore < +awayScore) {
+      } else if (hasScores && +homeScore < +awayScore) {
         homeClass = "loser";
         awayClass = "winner";
       }
 
       const matchupEl = document.createElement("div");
-      matchupEl.className = "matchup fade-up";
-      matchupEl.innerHTML = `
-        <div class="team ${awayClass}">
-          <img class="team-logo" src="${awayLogo}" alt="${awayName}" />
-          <div>
-            <div class="team-name">${awayName}</div>
-            <div class="record">${awayRec}</div>
+      matchupEl.className = "matchup fade-up" + (isBye ? " matchup-bye" : "");
+
+      if (isBye) {
+        matchupEl.innerHTML = `
+          <div class="team ${homeClass}">
+            <img class="team-logo" src="${homeLogo}" alt="${homeName}" />
+            <div>
+              <div class="team-name">${homeName}</div>
+              <div class="record">${homeRec}</div>
+            </div>
           </div>
-        </div>
-        <div class="score">
-          ${awayScore} <br>vs<br> ${homeScore} <br>
-        </div>
-        <div class="team ${homeClass}">
-          <img class="team-logo" src="${homeLogo}" alt="${homeName}" />
-          <div>
-            <div class="team-name">${homeName}</div>
-            <div class="record">${homeRec}</div>
+          <div class="score bye-score">FIRST-ROUND<br>BYE</div>
+        `;
+      } else {
+        matchupEl.innerHTML = `
+          <div class="team ${awayClass}">
+            <img class="team-logo" src="${awayLogo}" alt="${awayName}" />
+            <div>
+              <div class="team-name">${awayName}</div>
+              <div class="record">${awayRec}</div>
+            </div>
           </div>
-        </div>
-      `;
+          <div class="score">
+            ${awayScore} <br>vs<br> ${homeScore} <br>
+          </div>
+          <div class="team ${homeClass}">
+            <img class="team-logo" src="${homeLogo}" alt="${homeName}" />
+            <div>
+              <div class="team-name">${homeName}</div>
+              <div class="record">${homeRec}</div>
+            </div>
+          </div>
+        `;
+      }
       container.appendChild(matchupEl);
     });
 
