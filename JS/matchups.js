@@ -2,7 +2,7 @@ const LEAGUE_ID = "467985";
 const SEASON_ID = 2026;
 const REFRESH_INTERVAL = 15 * 60 * 1000; // Refresh the local snapshot every 15 minutes
 
-let currentWeek = 15; // <-- Force starting week here
+let currentWeek = 16; // <-- Force starting week here
 
 // --- Fetch and render matchups ---
 async function fetchMatchups(leagueId, seasonId, week) {
