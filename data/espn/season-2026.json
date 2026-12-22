@@ -1641,7 +1641,7 @@
         }
       },
       "away": {
-        "teamId": 20,
+        "teamId": 1,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
           "appliedStatTotal": 0.0
@@ -1654,7 +1654,7 @@
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
       "winner": "UNDECIDED",
       "home": {
-        "teamId": 1,
+        "teamId": 20,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
           "appliedStatTotal": 0.0
@@ -1753,5 +1753,5 @@
       }
     ]
   },
-  "_rhflCacheUpdatedAt": "2026-12-22T09:58:45Z"
+  "_rhflCacheUpdatedAt": "2026-12-22T22:24:31Z"
 }
