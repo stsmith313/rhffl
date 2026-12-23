@@ -256,6 +256,67 @@
             font-size: 18px;
             color: #1f2937;
         }
+
+        /* Hall layout: three cards per row on desktop, responsive below. */
+        .hall-tabs-section {
+            width: min(1200px, calc(100% - 2rem));
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #champions.tab-content.active,
+        #tournament.tab-content.active,
+        #shame.tab-content.active {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            align-items: stretch;
+            justify-content: center;
+            gap: 1.5rem;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        #champions .record-cards,
+        #tournament .record-cards,
+        #shame .record-cards {
+            width: 100%;
+            min-width: 0;
+            max-width: none;
+            box-sizing: border-box;
+        }
+
+        /* A lone Hall of Shame card belongs in the center column. */
+        #shame .record-cards {
+            grid-column: 2;
+        }
+
+        @media (max-width: 850px) {
+            #champions.tab-content.active,
+            #tournament.tab-content.active,
+            #shame.tab-content.active {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            #shame .record-cards {
+                grid-column: 1 / -1;
+                justify-self: center;
+                max-width: 360px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            #champions.tab-content.active,
+            #tournament.tab-content.active,
+            #shame.tab-content.active {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            #shame .record-cards {
+                grid-column: 1;
+                width: 100%;
+            }
+        }
+
     </style>
     <!-- Required meta tags -->
     <meta charset="utf-8">
