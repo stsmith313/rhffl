@@ -652,7 +652,7 @@
   <ul class="roster-list">
     ${data.roster.map(p => `
       <li>
-        <img src="${p.position === 16 ? 'https://a.espncdn.com/i/teamlogos/nfl/500/' + (teamMap[p.team] || '').toLowerCase() + '.png' : 'https://a.espncdn.com/i/headshots/nfl/players/full/' + p.id + '.png'}" alt="${p.name}" class="player-pic">
+        <img src="${p.slot === 'D/ST' || /D\/ST$/i.test(p.name) ? 'https://a.espncdn.com/i/teamlogos/nfl/500/' + (teamMap[p.team] || '').toLowerCase() + '.png' : 'https://a.espncdn.com/i/headshots/nfl/players/full/' + p.id + '.png'}" alt="${p.name}" class="player-pic">
         <div class="player-info">
           <strong>${p.slot}</strong>: ${p.name} – ${teamMap[p.team] || 'N/A'} (${positionMap[p.position] || 'N/A'})
         </div>
