@@ -10,7 +10,7 @@
         { "name": "Tee Higgins", "team": 4, "position": 3, "slot": "WR", "id": 4239993 },
         { "name": "Brian Thomas Jr.", "team": 30, "position": 3, "slot": "WR", "id": 4432773 },
         { "name": "George Kittle", "team": 13, "position": 4, "slot": "TE", "id": 16800 },
-        { "name": "Joe Mixon", "team": 34, "position": 6, "slot": "QB", "id": 3116385 },
+        { "name": "Joe Mixon", "team": 34, "position": 6, "slot": "RB", "id": 3116385 },
         { "name": "Bryce Young", "team": 29, "position": 6, "slot": "QB", "id": 4685720 },
         { "name": "Chargers D/ST", "team": 24, "position": 16, "slot": "D/ST", "id": -16024 },
         { "name": "Ka'imi Fairbairn", "team": 34, "position": 5, "slot": "K", "id": 2971573 },
