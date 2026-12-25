@@ -1577,14 +1577,14 @@
         "teamId": 19,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 0.0
+          "appliedStatTotal": 23.9
         }
       },
       "away": {
         "teamId": 3,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 0.0
+          "appliedStatTotal": 5.2
         }
       }
     },
@@ -1604,7 +1604,7 @@
         "teamId": 13,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 0.0
+          "appliedStatTotal": 30.3
         }
       }
     },
@@ -1624,7 +1624,7 @@
         "teamId": 12,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 11.7
+          "appliedStatTotal": 27.36
         }
       }
     },
@@ -1644,7 +1644,7 @@
         "teamId": 1,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 0.0
+          "appliedStatTotal": 15.2
         }
       }
     },
@@ -1664,7 +1664,7 @@
         "teamId": 10,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 0.0
+          "appliedStatTotal": 9.6
         }
       }
     },
@@ -1753,5 +1753,5 @@
       }
     ]
   },
-  "_rhflCacheUpdatedAt": "2026-12-25T08:50:03Z"
+  "_rhflCacheUpdatedAt": "2026-12-25T21:29:14Z"
 }
