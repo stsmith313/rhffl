@@ -1617,7 +1617,7 @@
         "teamId": 4,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 54.11
+          "appliedStatTotal": 94.62
         }
       },
       "away": {
@@ -1657,7 +1657,7 @@
         "teamId": 20,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 14.8
+          "appliedStatTotal": 32.94
         }
       },
       "away": {
@@ -1753,5 +1753,5 @@
       }
     ]
   },
-  "_rhflCacheUpdatedAt": "2026-12-26T01:40:48Z"
+  "_rhflCacheUpdatedAt": "2026-12-26T07:50:41Z"
 }
