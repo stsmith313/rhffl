@@ -1,6 +1,6 @@
 {
   "seasonId": 2026,
-  "scoringPeriodId": 16,
+  "scoringPeriodId": 17,
   "teams": [
     {
       "id": 1,
@@ -1572,119 +1572,203 @@
       "id": 92,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_BRACKET",
-      "winner": "UNDECIDED",
+      "winner": "HOME",
       "home": {
         "teamId": 19,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 161.78
-        }
+        "totalPoints": 161.78
       },
       "away": {
         "teamId": 3,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 92.5
-        }
+        "totalPoints": 95.14
       }
     },
     {
       "id": 93,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_BRACKET",
-      "winner": "UNDECIDED",
+      "winner": "HOME",
       "home": {
         "teamId": 18,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 122.06
-        }
+        "totalPoints": 139.46
       },
       "away": {
         "teamId": 13,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 121.23
-        }
+        "totalPoints": 121.23
       }
     },
     {
       "id": 94,
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED",
+      "winner": "HOME",
       "home": {
         "teamId": 4,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 128.06
-        }
+        "totalPoints": 133.16
       },
       "away": {
         "teamId": 12,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 106.31
-        }
+        "totalPoints": 109.31
       }
     },
     {
       "id": 95,
       "matchupPeriodId": 16,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED",
+      "winner": "AWAY",
       "home": {
         "teamId": 16,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 128.22
-        }
+        "totalPoints": 128.22
       },
       "away": {
         "teamId": 1,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 155.39
-        }
+        "totalPoints": 163.49
       }
     },
     {
       "id": 96,
       "matchupPeriodId": 16,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED",
+      "winner": "HOME",
       "home": {
         "teamId": 20,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 118.09
-        }
+        "totalPoints": 118.09
       },
       "away": {
         "teamId": 10,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 94.19
-        }
+        "totalPoints": 94.19
       }
     },
     {
       "id": 97,
       "matchupPeriodId": 16,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
-      "winner": "UNDECIDED",
+      "winner": "HOME",
       "home": {
         "teamId": 5,
-        "totalPoints": 0.0,
-        "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 107.78
-        }
+        "totalPoints": 107.78
       },
       "away": {
         "teamId": 15,
+        "totalPoints": 104.99
+      }
+    },
+    {
+      "id": 98,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_BRACKET",
+      "winner": "UNDECIDED",
+      "home": {
+        "teamId": 19,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 101.19
+          "appliedStatTotal": 0.0
+        }
+      },
+      "away": {
+        "teamId": 18,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      }
+    },
+    {
+      "id": 99,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED",
+      "home": {
+        "teamId": 3,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      },
+      "away": {
+        "teamId": 13,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      }
+    },
+    {
+      "id": 100,
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED",
+      "home": {
+        "teamId": 4,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      }
+    },
+    {
+      "id": 101,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED",
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      },
+      "away": {
+        "teamId": 20,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      }
+    },
+    {
+      "id": 102,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED",
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      }
+    },
+    {
+      "id": 103,
+      "matchupPeriodId": 17,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "winner": "UNDECIDED",
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
+        }
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "rosterForCurrentScoringPeriod": {
+          "appliedStatTotal": 0.0
         }
       }
     }
@@ -1753,5 +1837,5 @@
       }
     ]
   },
-  "_rhflCacheUpdatedAt": "2026-12-29T02:34:29Z"
+  "_rhflCacheUpdatedAt": "2026-12-29T10:04:48Z"
 }
