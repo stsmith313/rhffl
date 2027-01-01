@@ -1668,7 +1668,7 @@
         "teamId": 18,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 18.9
+          "appliedStatTotal": 73.2
         }
       }
     },
@@ -1681,14 +1681,14 @@
         "teamId": 3,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 1.8
+          "appliedStatTotal": 3.2
         }
       },
       "away": {
         "teamId": 13,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 6.9
+          "appliedStatTotal": 32.6
         }
       }
     },
@@ -1708,7 +1708,7 @@
         "teamId": 12,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 6.76
+          "appliedStatTotal": 32.6
         }
       }
     },
@@ -1761,14 +1761,14 @@
         "teamId": 15,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 3.3
+          "appliedStatTotal": 9.2
         }
       },
       "away": {
         "teamId": 10,
         "totalPoints": 0.0,
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 5.0
+          "appliedStatTotal": 22.9
         }
       }
     }
@@ -1837,5 +1837,5 @@
       }
     ]
   },
-  "_rhflCacheUpdatedAt": "2027-01-01T02:05:01Z"
+  "_rhflCacheUpdatedAt": "2027-01-01T09:51:20Z"
 }
